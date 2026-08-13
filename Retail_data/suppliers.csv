@@ -1,0 +1,101 @@
+supplier_id,supplier_name,email,phone,city,state,registered_date,status
+1,Global Traders 001,supplier001@example.com,+91-8281810600,Delhi,Delhi,2024-06-09,Active
+2,FreshMart Suppliers 002,supplier002@example.com,+91-7693847829,Bengaluru,Karnataka,2021-01-18,Active
+3,BestBuy Wholesale 003,supplier003@example.com,+91-9098545541,Bengaluru,Karnataka,2015-03-21,Active
+4,Apex Trading 004,supplier004@example.com,+91-8028439863,Aurangabad,Maharashtra,2015-08-26,Active
+5,QuickSupply 005,supplier005@example.com,+91-7367878761,Mumbai,Maharashtra,2023-03-17,Inactive
+6,Metro Supplies 006,supplier006@example.com,+91-7540137296,Ahmedabad,Gujarat,2016-06-09,Inactive
+7,Royal Distribution 007,supplier007@example.com,+91-8138409539,Nashik,Maharashtra,2020-12-01,Inactive
+8,Star Distribution 008,supplier008@example.com,+91-9962958940,Ahmedabad,Gujarat,2017-04-03,Active
+9,Shree Enterprises 009,supplier009@example.com,+91-9791205006,Delhi,Delhi,2019-03-10,Inactive
+10,GreenLeaf Traders 010,supplier010@example.com,+91-7519709079,Chennai,Tamil Nadu,2017-10-12,Active
+11,Metro Supplies 011,supplier011@example.com,+91-7090341465,Bengaluru,Karnataka,2021-08-06,Active
+12,QuickSupply 012,supplier012@example.com,+91-7030884438,Nagpur,Maharashtra,2015-10-18,Active
+13,National Wholesale 013,supplier013@example.com,+91-7134917627,Mumbai,Maharashtra,2024-08-22,Active
+14,Metro Supplies 014,supplier014@example.com,+91-8022222125,Ahmedabad,Gujarat,2018-02-14,Inactive
+15,Star Distribution 015,supplier015@example.com,+91-7568275055,Ahmedabad,Gujarat,2023-02-10,Inactive
+16,National Wholesale 016,supplier016@example.com,+91-8748309234,Chennai,Tamil Nadu,2017-02-18,Active
+17,Global Traders 017,supplier017@example.com,+91-8851350739,Delhi,Delhi,2018-12-22,Inactive
+18,ValueMart Supply 018,supplier018@example.com,+91-7232663462,Chennai,Tamil Nadu,2022-07-21,Active
+19,Prime Wholesale 019,supplier019@example.com,+91-8457293575,Hyderabad,Telangana,2023-12-24,Active
+20,National Wholesale 020,supplier020@example.com,+91-7816941039,Nagpur,Maharashtra,2021-01-05,Inactive
+21,FreshMart Suppliers 021,supplier021@example.com,+91-7788075126,Hyderabad,Telangana,2018-02-14,Inactive
+22,National Wholesale 022,supplier022@example.com,+91-8903232052,Mumbai,Maharashtra,2024-01-23,Active
+23,Prime Wholesale 023,supplier023@example.com,+91-9321807489,Delhi,Delhi,2024-05-17,Active
+24,Metro Supplies 024,supplier024@example.com,+91-7714300770,Nagpur,Maharashtra,2019-07-23,Inactive
+25,Quality Wholesale 025,supplier025@example.com,+91-8722454917,Nagpur,Maharashtra,2015-08-29,Active
+26,Shree Enterprises 026,supplier026@example.com,+91-8676848676,Pune,Maharashtra,2017-12-22,Inactive
+27,Sunrise Suppliers 027,supplier027@example.com,+91-9991837720,Hyderabad,Telangana,2023-03-12,Inactive
+28,FreshMart Suppliers 028,supplier028@example.com,+91-8274350418,Nagpur,Maharashtra,2017-06-10,Active
+29,QuickSupply 029,supplier029@example.com,+91-9328710672,Jaipur,Rajasthan,2015-09-07,Active
+30,Prime Wholesale 030,supplier030@example.com,+91-9509023674,Pune,Maharashtra,2020-05-06,Active
+31,Prime Wholesale 031,supplier031@example.com,+91-7344076115,Ahmedabad,Gujarat,2024-07-19,Active
+32,Metro Supplies 032,supplier032@example.com,+91-7291889680,Surat,Gujarat,2022-07-28,Active
+33,Shree Enterprises 033,supplier033@example.com,+91-9446737272,Mumbai,Maharashtra,2017-10-05,Active
+34,BestBuy Wholesale 034,supplier034@example.com,+91-8800557283,Mumbai,Maharashtra,2022-05-16,Active
+35,Reliable Goods 035,supplier035@example.com,+91-9876451163,Nagpur,Maharashtra,2023-01-12,Active
+36,National Wholesale 036,supplier036@example.com,+91-8699887270,Aurangabad,Maharashtra,2016-06-20,Active
+37,Smart Source 037,supplier037@example.com,+91-7311570307,Bengaluru,Karnataka,2015-02-08,Inactive
+38,BestBuy Wholesale 038,supplier038@example.com,+91-7429416213,Surat,Gujarat,2015-10-28,Active
+39,GreenLeaf Traders 039,supplier039@example.com,+91-7568896616,Aurangabad,Maharashtra,2018-11-30,Active
+40,National Wholesale 040,supplier040@example.com,+91-8224011538,Bengaluru,Karnataka,2016-10-08,Inactive
+41,Royal Distribution 041,supplier041@example.com,+91-8299301222,Jaipur,Rajasthan,2021-11-10,Active
+42,Royal Distribution 042,supplier042@example.com,+91-9849232839,Aurangabad,Maharashtra,2016-02-29,Active
+43,Reliable Goods 043,supplier043@example.com,+91-7459716009,Mumbai,Maharashtra,2023-04-29,Active
+44,Reliable Goods 044,supplier044@example.com,+91-9597724331,Aurangabad,Maharashtra,2017-05-12,Active
+45,Star Distribution 045,supplier045@example.com,+91-9724031273,Delhi,Delhi,2024-07-25,Active
+46,GreenLeaf Traders 046,supplier046@example.com,+91-8078557553,Chennai,Tamil Nadu,2024-06-27,Active
+47,Metro Supplies 047,supplier047@example.com,+91-8819244083,Delhi,Delhi,2024-04-20,Active
+48,Prime Wholesale 048,supplier048@example.com,+91-8432614422,Pune,Maharashtra,2023-08-25,Active
+49,Reliable Goods 049,supplier049@example.com,+91-8897669065,Nashik,Maharashtra,2021-03-09,Inactive
+50,Royal Distribution 050,supplier050@example.com,+91-7480494664,Pune,Maharashtra,2015-11-05,Active
+51,Royal Distribution 051,supplier051@example.com,+91-8585770584,Pune,Maharashtra,2021-07-13,Active
+52,ValueMart Supply 052,supplier052@example.com,+91-7179653598,Nashik,Maharashtra,2018-06-16,Active
+53,Prime Wholesale 053,supplier053@example.com,+91-7902271852,Bengaluru,Karnataka,2022-08-25,Active
+54,Global Traders 054,supplier054@example.com,+91-9404681399,Bengaluru,Karnataka,2024-11-30,Inactive
+55,BestBuy Wholesale 055,supplier055@example.com,+91-7663801533,Jaipur,Rajasthan,2017-08-27,Active
+56,Bright Enterprises 056,supplier056@example.com,+91-7106456634,Hyderabad,Telangana,2017-01-04,Active
+57,ValueMart Supply 057,supplier057@example.com,+91-8065870178,Delhi,Delhi,2017-12-28,Active
+58,Global Traders 058,supplier058@example.com,+91-7166320906,Hyderabad,Telangana,2024-08-17,Inactive
+59,National Wholesale 059,supplier059@example.com,+91-8976987348,Nagpur,Maharashtra,2018-12-03,Active
+60,National Wholesale 060,supplier060@example.com,+91-7101637979,Nagpur,Maharashtra,2022-05-27,Active
+61,Shree Enterprises 061,supplier061@example.com,+91-8196591018,Bengaluru,Karnataka,2024-09-10,Active
+62,Reliable Goods 062,supplier062@example.com,+91-9755143093,Bengaluru,Karnataka,2020-09-17,Inactive
+63,Royal Distribution 063,supplier063@example.com,+91-7118543408,Bengaluru,Karnataka,2016-04-17,Active
+64,Bright Enterprises 064,supplier064@example.com,+91-8140169349,Surat,Gujarat,2015-06-06,Active
+65,BestBuy Wholesale 065,supplier065@example.com,+91-8484714820,Hyderabad,Telangana,2023-03-04,Active
+66,ValueMart Supply 066,supplier066@example.com,+91-9196545325,Surat,Gujarat,2016-04-18,Inactive
+67,QuickSupply 067,supplier067@example.com,+91-8094024844,Nagpur,Maharashtra,2015-07-01,Inactive
+68,ABC Distributors 068,supplier068@example.com,+91-9312633708,Ahmedabad,Gujarat,2022-09-14,Active
+69,Apex Trading 069,supplier069@example.com,+91-7300535210,Hyderabad,Telangana,2022-06-13,Active
+70,BestBuy Wholesale 070,supplier070@example.com,+91-9849227494,Bengaluru,Karnataka,2024-07-05,Active
+71,Sunrise Suppliers 071,supplier071@example.com,+91-8328367510,Ahmedabad,Gujarat,2022-06-24,Inactive
+72,Urban Distributors 072,supplier072@example.com,+91-9994487334,Hyderabad,Telangana,2018-04-26,Active
+73,Star Distribution 073,supplier073@example.com,+91-9855850145,Hyderabad,Telangana,2019-04-02,Active
+74,BestBuy Wholesale 074,supplier074@example.com,+91-8292569882,Surat,Gujarat,2019-07-22,Active
+75,Sunrise Suppliers 075,supplier075@example.com,+91-7902727745,Aurangabad,Maharashtra,2019-10-27,Active
+76,Smart Source 076,supplier076@example.com,+91-8899061865,Chennai,Tamil Nadu,2022-07-30,Active
+77,GreenLeaf Traders 077,supplier077@example.com,+91-7728818981,Chennai,Tamil Nadu,2022-05-22,Active
+78,Sunrise Suppliers 078,supplier078@example.com,+91-9851230518,Ahmedabad,Gujarat,2022-02-05,Active
+79,Metro Supplies 079,supplier079@example.com,+91-9889635392,Nagpur,Maharashtra,2018-06-25,Active
+80,Star Distribution 080,supplier080@example.com,+91-7104906255,Nashik,Maharashtra,2015-07-09,Active
+81,Quality Wholesale 081,supplier081@example.com,+91-7312794864,Surat,Gujarat,2020-02-09,Inactive
+82,QuickSupply 082,supplier082@example.com,+91-9990818727,Nagpur,Maharashtra,2019-04-22,Inactive
+83,Shree Enterprises 083,supplier083@example.com,+91-7633814084,Nagpur,Maharashtra,2022-05-11,Active
+84,Global Traders 084,supplier084@example.com,+91-7939915527,Hyderabad,Telangana,2016-12-21,Inactive
+85,Prime Wholesale 085,supplier085@example.com,+91-8070298438,Ahmedabad,Gujarat,2024-07-06,Active
+86,Smart Source 086,supplier086@example.com,+91-8995627518,Nashik,Maharashtra,2022-06-27,Active
+87,Smart Source 087,supplier087@example.com,+91-9168005699,Surat,Gujarat,2019-10-14,Inactive
+88,Bright Enterprises 088,supplier088@example.com,+91-9038711176,Jaipur,Rajasthan,2020-01-18,Active
+89,National Wholesale 089,supplier089@example.com,+91-8191043170,Delhi,Delhi,2023-08-03,Inactive
+90,National Wholesale 090,supplier090@example.com,+91-8889238423,Aurangabad,Maharashtra,2015-11-14,Active
+91,National Wholesale 091,supplier091@example.com,+91-8442454200,Aurangabad,Maharashtra,2018-08-02,Active
+92,FreshMart Suppliers 092,supplier092@example.com,+91-7993260504,Nashik,Maharashtra,2019-04-18,Active
+93,Star Distribution 093,supplier093@example.com,+91-8781844052,Mumbai,Maharashtra,2019-07-28,Active
+94,Royal Distribution 094,supplier094@example.com,+91-8785736751,Chennai,Tamil Nadu,2015-09-13,Active
+95,ValueMart Supply 095,supplier095@example.com,+91-9508601974,Hyderabad,Telangana,2022-10-19,Active
+96,QuickSupply 096,supplier096@example.com,+91-9048612358,Hyderabad,Telangana,2015-01-25,Active
+97,Sunrise Suppliers 097,supplier097@example.com,+91-8799682701,Hyderabad,Telangana,2021-01-13,Active
+98,Quality Wholesale 098,supplier098@example.com,+91-8172248246,Nagpur,Maharashtra,2019-11-21,Inactive
+99,ABC Distributors 099,supplier099@example.com,+91-8443665390,Hyderabad,Telangana,2022-07-02,Inactive
+100,Bright Enterprises 100,supplier100@example.com,+91-7548157187,Chennai,Tamil Nadu,2021-12-23,Active

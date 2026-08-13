@@ -1,0 +1,1001 @@
+product_id,product_name,category_id,supplier_id,unit,cost_price,selling_price,reorder_level,status
+1,Ultra Sports Box 0001,13,76,Kg,2835.03,3160.79,28,Active
+2,Eco Clothing Pro 0002,9,49,Pack,1656.94,2237.01,58,Active
+3,Eco Snacks Kit 0003,3,61,Bottle,126.33,176.44,13,Active
+4,Smart Groceries Kit 0004,1,32,Box,1020.82,1134.34,65,Active
+5,Eco Fresh Food Box 0005,19,28,Liter,2341.22,2905.3,82,Active
+6,Daily Kitchen Classic 0006,6,40,Bottle,567.25,631.99,53,Discontinued
+7,Fresh Electronics Bottle 0007,7,10,Bottle,2972.73,4627.99,43,Active
+8,Eco Fresh Food Bottle 0008,19,6,Liter,1755.6,2344.79,87,Active
+9,Eco Groceries Max 0009,1,54,Bottle,4116.98,4767.65,24,Discontinued
+10,Advanced Kitchen Mini 0010,6,94,Kg,2623.08,3823.8,64,Discontinued
+11,Classic Fresh Food Set 0011,19,35,Kg,1631.85,2015.37,36,Discontinued
+12,Super Fresh Food Plus 0012,19,79,Box,3350.9,4305.97,67,Active
+13,Daily Beauty Mini 0013,12,34,Piece,1721.48,2727.13,71,Active
+14,Fresh Snacks Max 0014,3,31,Bottle,3608.77,4939.39,96,Discontinued
+15,Fresh Pet Supplies Set 0015,15,3,Bottle,492.48,601.75,79,Active
+16,Value Automotive Plus 0016,16,71,Pack,2668.68,3560.09,94,Discontinued
+17,Fresh Clothing Plus 0017,9,40,Piece,1279.48,1492.34,100,Active
+18,Advanced Electronics Mini 0018,7,28,Liter,3700.87,4633.77,41,Active
+19,Premium Electronics Mini 0019,7,38,Box,1160.59,1391.19,40,Active
+20,Super Beverages Bottle 0020,2,71,Piece,1481.92,2399.6,78,Active
+21,Premium Automotive Set 0021,16,62,Kg,2219.13,2666.06,19,Active
+22,Premium Sports Box 0022,13,63,Box,398.19,575.86,77,Active
+23,Advanced Snacks Classic 0023,3,32,Liter,618.7,940.7,33,Discontinued
+24,Ultra Pet Supplies Set 0024,15,57,Liter,1507.85,2146.71,84,Active
+25,Fresh Packaged Food Set 0025,20,95,Bottle,523.19,794.99,15,Active
+26,Ultra Mobile Accessories Max 0026,8,23,Bottle,2773.4,3289.51,81,Discontinued
+27,Super Footwear Bottle 0027,10,5,Bottle,1180.44,1757.47,34,Active
+28,Classic Fresh Food Mini 0028,19,85,Box,4025.41,4865.92,87,Active
+29,Daily Clothing Classic 0029,9,19,Bottle,384.91,458.53,77,Active
+30,Ultra Pet Supplies Set 0030,15,16,Liter,2359.43,2989.99,74,Discontinued
+31,Eco Pet Supplies Classic 0031,15,11,Pack,3002.24,4771.11,8,Active
+32,Premium Mobile Accessories Set 0032,8,87,Liter,4184.71,5927.05,10,Active
+33,Smart Automotive Classic 0033,16,67,Kg,3268.0,5241.35,86,Discontinued
+34,Classic Snacks Box 0034,3,61,Pack,1759.37,2257.83,57,Discontinued
+35,Value Footwear Pack 0035,10,85,Kg,4727.61,7315.79,16,Active
+36,Value Clothing Pack 0036,9,42,Bottle,606.13,924.29,74,Discontinued
+37,Super Toys Max 0037,14,7,Piece,962.29,1249.99,31,Active
+38,Super Appliances Bottle 0038,18,17,Piece,4640.53,6222.78,85,Active
+39,Classic Kitchen Kit 0039,6,40,Piece,2767.67,3885.08,64,Active
+40,Daily Home Care Pro 0040,5,64,Kg,4665.29,5880.71,65,Active
+41,Advanced Pet Supplies Mini 0041,15,71,Bottle,748.87,902.27,22,Active
+42,Value Clothing Set 0042,9,99,Piece,3956.33,5254.87,41,Active
+43,Smart Fresh Food Max 0043,19,75,Liter,4994.54,6839.03,66,Active
+44,Eco Stationery Kit 0044,11,71,Bottle,3821.48,4996.45,35,Discontinued
+45,Super Mobile Accessories Pro 0045,8,100,Kg,2071.55,2641.22,89,Active
+46,Eco Automotive Bottle 0046,16,5,Kg,657.44,1072.25,17,Discontinued
+47,Smart Groceries Bottle 0047,1,93,Kg,746.45,1178.65,38,Active
+48,Eco Packaged Food Mini 0048,20,89,Kg,2005.49,2294.63,45,Discontinued
+49,Daily Appliances Kit 0049,18,5,Bottle,3098.77,3808.77,16,Discontinued
+50,Super Personal Care Box 0050,4,98,Bottle,3179.73,5023.71,43,Active
+51,Eco Beverages Pro 0051,2,42,Box,3986.83,5028.8,36,Discontinued
+52,Classic Fresh Food Classic 0052,19,88,Kg,3968.82,4736.75,84,Active
+53,Daily Automotive Max 0053,16,75,Pack,741.3,1003.45,90,Active
+54,Super Pet Supplies Plus 0054,15,37,Liter,3397.73,4032.72,43,Discontinued
+55,Ultra Clothing Max 0055,9,59,Piece,4231.16,5117.88,35,Discontinued
+56,Daily Fresh Food Pack 0056,19,46,Bottle,2886.82,4751.65,55,Active
+57,Premium Groceries Classic 0057,1,73,Bottle,4329.38,6615.6,68,Active
+58,Fresh Mobile Accessories Classic 0058,8,78,Pack,4015.6,4900.85,91,Active
+59,Super Personal Care Pack 0059,4,81,Liter,3242.31,4117.45,51,Active
+60,Fresh Snacks Box 0060,3,38,Liter,1653.79,2197.1,51,Active
+61,Daily Kitchen Plus 0061,6,33,Piece,4572.82,7404.78,64,Active
+62,Ultra Home Care Mini 0062,5,97,Pack,4833.51,7603.48,16,Discontinued
+63,Daily Groceries Classic 0063,1,34,Kg,2696.76,3640.98,86,Active
+64,Value Personal Care Plus 0064,4,87,Liter,1192.09,1327.71,33,Active
+65,Smart Pet Supplies Pack 0065,15,90,Piece,1531.89,2029.08,43,Discontinued
+66,Ultra Personal Care Max 0066,4,13,Pack,1196.96,1670.54,90,Discontinued
+67,Classic Fresh Food Max 0067,19,96,Liter,3641.2,5778.5,57,Active
+68,Fresh Beverages Plus 0068,2,89,Piece,1871.53,2515.08,92,Active
+69,Fresh Appliances Bottle 0069,18,83,Kg,1812.61,2390.79,16,Active
+70,Smart Packaged Food Classic 0070,20,3,Box,281.38,361.13,13,Active
+71,Smart Fresh Food Classic 0071,19,28,Piece,4070.87,4999.64,40,Active
+72,Premium Home Care Box 0072,5,70,Piece,1275.75,1525.76,50,Active
+73,Smart Fresh Food Pro 0073,19,42,Liter,108.43,135.1,19,Active
+74,Classic Automotive Max 0074,16,58,Liter,3896.74,5386.39,33,Active
+75,Premium Home Decor Max 0075,17,39,Kg,2306.47,3760.04,59,Active
+76,Classic Automotive Plus 0076,16,92,Liter,4551.21,5190.29,23,Active
+77,Eco Home Care Pro 0077,5,36,Liter,3132.86,4454.77,72,Active
+78,Classic Pet Supplies Mini 0078,15,65,Bottle,3038.97,3508.64,32,Discontinued
+79,Ultra Pet Supplies Pro 0079,15,30,Bottle,2086.65,3244.91,17,Active
+80,Smart Toys Max 0080,14,41,Piece,3335.59,4355.83,16,Active
+81,Smart Snacks Mini 0081,3,56,Piece,509.93,768.13,80,Active
+82,Ultra Personal Care Pack 0082,4,53,Pack,1787.38,2620.19,81,Active
+83,Super Beauty Kit 0083,12,14,Piece,2902.26,3532.07,49,Active
+84,Ultra Personal Care Mini 0084,4,98,Liter,1414.48,1731.87,83,Active
+85,Smart Packaged Food Set 0085,20,85,Bottle,4152.42,5178.47,44,Active
+86,Ultra Beauty Bottle 0086,12,1,Box,931.59,1098.15,99,Active
+87,Super Snacks Plus 0087,3,96,Box,2666.5,3484.87,52,Active
+88,Premium Stationery Box 0088,11,100,Box,4708.79,6723.79,84,Active
+89,Advanced Snacks Max 0089,3,35,Kg,2232.27,2976.08,39,Active
+90,Advanced Home Decor Max 0090,17,15,Liter,1745.51,2026.52,90,Active
+91,Premium Beverages Kit 0091,2,29,Pack,1994.46,2851.34,32,Active
+92,Ultra Clothing Box 0092,9,38,Box,1660.77,1833.91,53,Active
+93,Classic Home Decor Pro 0093,17,72,Bottle,4171.77,6438.75,10,Discontinued
+94,Advanced Groceries Pro 0094,1,59,Liter,4608.18,7254.01,56,Discontinued
+95,Smart Footwear Classic 0095,10,15,Kg,2043.01,3332.99,93,Active
+96,Advanced Snacks Pro 0096,3,56,Liter,4227.09,5215.49,15,Discontinued
+97,Smart Footwear Bottle 0097,10,96,Liter,1717.38,2203.72,86,Active
+98,Eco Home Decor Box 0098,17,66,Box,993.7,1517.31,18,Active
+99,Classic Clothing Box 0099,9,26,Bottle,892.29,1056.54,68,Discontinued
+100,Advanced Fresh Food Classic 0100,19,98,Pack,2909.96,4291.1,85,Active
+101,Daily Home Care Set 0101,5,57,Liter,369.38,496.16,12,Active
+102,Premium Home Decor Plus 0102,17,10,Pack,1572.73,2120.91,14,Active
+103,Value Packaged Food Pack 0103,20,77,Kg,2550.13,3454.13,78,Active
+104,Premium Stationery Max 0104,11,78,Piece,2393.88,2831.9,48,Active
+105,Super Home Decor Max 0105,17,83,Liter,887.62,1097.33,71,Active
+106,Eco Beauty Classic 0106,12,48,Piece,4592.15,6029.86,85,Active
+107,Daily Snacks Set 0107,3,43,Bottle,499.69,736.1,89,Active
+108,Eco Stationery Set 0108,11,11,Bottle,2926.22,3446.46,94,Discontinued
+109,Value Home Care Pro 0109,5,77,Bottle,3552.91,4073.75,47,Active
+110,Eco Home Decor Pack 0110,17,12,Pack,3240.74,4319.5,44,Active
+111,Fresh Electronics Box 0111,7,44,Box,4739.91,6481.59,14,Active
+112,Value Personal Care Pack 0112,4,65,Bottle,3861.25,6020.91,48,Active
+113,Advanced Packaged Food Box 0113,20,49,Bottle,796.64,955.54,61,Active
+114,Super Toys Classic 0114,14,47,Pack,3391.52,4173.75,100,Discontinued
+115,Super Mobile Accessories Kit 0115,8,69,Pack,1218.67,1987.75,91,Discontinued
+116,Value Pet Supplies Pro 0116,15,99,Box,1430.41,1873.88,30,Active
+117,Value Clothing Bottle 0117,9,7,Bottle,3216.66,5084.78,71,Active
+118,Value Footwear Box 0118,10,11,Kg,3822.69,4778.5,16,Active
+119,Ultra Pet Supplies Mini 0119,15,45,Pack,4654.45,6182.01,35,Discontinued
+120,Classic Snacks Plus 0120,3,48,Box,1145.96,1461.42,22,Active
+121,Super Footwear Max 0121,10,61,Liter,3489.48,4104.8,5,Active
+122,Advanced Groceries Mini 0122,1,33,Kg,1101.8,1302.59,19,Active
+123,Advanced Mobile Accessories Max 0123,8,39,Piece,635.59,782.5,19,Discontinued
+124,Fresh Packaged Food Box 0124,20,69,Pack,111.68,154.5,59,Active
+125,Classic Packaged Food Mini 0125,20,46,Pack,1225.6,1628.96,13,Active
+126,Eco Sports Set 0126,13,61,Bottle,246.37,323.43,7,Active
+127,Classic Snacks Classic 0127,3,45,Bottle,1228.4,1795.19,47,Active
+128,Smart Beverages Max 0128,2,46,Bottle,2743.69,4245.67,66,Active
+129,Premium Home Care Set 0129,5,9,Box,3588.74,5810.11,10,Active
+130,Value Beverages Max 0130,2,41,Pack,4668.85,6459.17,9,Active
+131,Eco Footwear Set 0131,10,46,Piece,4314.83,4859.76,52,Discontinued
+132,Eco Sports Box 0132,13,96,Kg,2215.49,3602.53,93,Discontinued
+133,Ultra Beauty Bottle 0133,12,67,Kg,1355.6,1552.75,82,Active
+134,Daily Appliances Set 0134,18,38,Kg,1626.42,1860.69,82,Discontinued
+135,Eco Kitchen Classic 0135,6,89,Kg,2236.22,3009.78,40,Active
+136,Smart Snacks Pack 0136,3,86,Box,3198.44,4157.4,82,Discontinued
+137,Eco Beverages Plus 0137,2,17,Kg,364.15,556.49,77,Active
+138,Eco Packaged Food Max 0138,20,20,Piece,3404.94,5522.31,78,Active
+139,Fresh Home Decor Bottle 0139,17,47,Piece,2008.23,2926.51,99,Active
+140,Daily Automotive Set 0140,16,67,Bottle,1953.33,2752.09,62,Active
+141,Fresh Packaged Food Bottle 0141,20,37,Box,3479.08,5737.86,14,Discontinued
+142,Eco Kitchen Plus 0142,6,92,Bottle,2242.2,2574.68,13,Active
+143,Smart Footwear Plus 0143,10,21,Liter,3567.69,5744.08,33,Active
+144,Eco Electronics Mini 0144,7,18,Liter,1206.58,1655.08,52,Discontinued
+145,Daily Appliances Pro 0145,18,17,Bottle,3071.38,3524.16,97,Discontinued
+146,Classic Home Decor Box 0146,17,53,Pack,3852.75,5982.69,87,Active
+147,Value Pet Supplies Classic 0147,15,60,Box,3410.14,4397.32,21,Discontinued
+148,Daily Home Decor Box 0148,17,8,Box,4162.01,5764.2,46,Active
+149,Daily Beauty Kit 0149,12,67,Bottle,4477.78,7008.91,75,Active
+150,Value Home Care Box 0150,5,81,Liter,1535.04,2138.94,79,Active
+151,Eco Kitchen Classic 0151,6,85,Piece,3133.66,5001.64,8,Active
+152,Fresh Beverages Classic 0152,2,83,Kg,3861.98,4810.33,84,Active
+153,Daily Automotive Max 0153,16,81,Box,2741.52,3983.56,92,Discontinued
+154,Super Footwear Pro 0154,10,59,Kg,392.68,444.89,64,Active
+155,Eco Stationery Plus 0155,11,78,Kg,744.03,1170.97,21,Active
+156,Classic Home Decor Set 0156,17,72,Kg,557.73,687.66,36,Active
+157,Advanced Personal Care Pro 0157,4,7,Box,1472.35,1930.67,25,Active
+158,Super Fresh Food Mini 0158,19,93,Kg,1584.19,2407.52,68,Active
+159,Super Automotive Kit 0159,16,3,Box,477.54,628.58,79,Active
+160,Super Beverages Set 0160,2,7,Liter,1428.34,2040.58,6,Active
+161,Ultra Toys Plus 0161,14,18,Piece,4415.8,6624.27,56,Active
+162,Classic Fresh Food Pro 0162,19,72,Liter,997.44,1400.68,62,Active
+163,Classic Packaged Food Pro 0163,20,88,Pack,3066.88,3590.6,48,Active
+164,Premium Home Care Pack 0164,5,26,Piece,3024.24,3994.3,22,Active
+165,Value Automotive Box 0165,16,67,Pack,2301.23,3298.68,83,Active
+166,Daily Kitchen Classic 0166,6,51,Pack,4953.36,7462.86,69,Discontinued
+167,Eco Fresh Food Bottle 0167,19,39,Kg,2390.22,2651.11,79,Active
+168,Advanced Groceries Classic 0168,1,77,Box,2388.71,3898.11,97,Active
+169,Advanced Fresh Food Pro 0169,19,62,Box,877.44,1268.75,92,Active
+170,Premium Beverages Max 0170,2,74,Pack,4742.58,5503.49,58,Active
+171,Advanced Toys Max 0171,14,89,Bottle,1043.34,1435.64,98,Active
+172,Super Home Care Mini 0172,5,67,Kg,1060.49,1356.13,45,Active
+173,Daily Pet Supplies Classic 0173,15,69,Kg,1731.37,2241.88,29,Active
+174,Daily Clothing Set 0174,9,72,Bottle,1513.54,2448.63,31,Discontinued
+175,Daily Stationery Set 0175,11,62,Piece,1763.55,2845.55,78,Discontinued
+176,Daily Sports Pack 0176,13,45,Pack,4774.41,7364.71,96,Active
+177,Fresh Beauty Kit 0177,12,57,Liter,3290.18,4971.58,39,Active
+178,Fresh Home Care Pack 0178,5,14,Bottle,3089.91,4396.19,72,Active
+179,Super Mobile Accessories Bottle 0179,8,7,Bottle,527.98,676.69,22,Active
+180,Super Appliances Max 0180,18,21,Bottle,2052.33,3313.01,30,Active
+181,Classic Stationery Classic 0181,11,37,Box,3240.11,5182.12,73,Active
+182,Premium Kitchen Pro 0182,6,54,Kg,4414.76,5283.07,28,Active
+183,Eco Beverages Set 0183,2,2,Kg,1513.01,2165.92,87,Discontinued
+184,Classic Home Care Plus 0184,5,65,Box,2356.06,2841.52,98,Discontinued
+185,Daily Clothing Classic 0185,9,92,Bottle,955.41,1438.03,29,Active
+186,Value Packaged Food Plus 0186,20,82,Piece,4488.3,6978.61,56,Active
+187,Premium Kitchen Set 0187,6,18,Kg,2402.95,3880.05,35,Discontinued
+188,Premium Clothing Set 0188,9,43,Bottle,1530.67,2292.31,51,Active
+189,Ultra Beverages Mini 0189,2,86,Bottle,617.58,783.55,44,Active
+190,Smart Footwear Max 0190,10,48,Box,3084.69,3764.93,63,Active
+191,Value Toys Kit 0191,14,90,Box,2759.7,3750.31,92,Active
+192,Advanced Home Decor Bottle 0192,17,58,Piece,2655.02,3448.82,75,Active
+193,Value Fresh Food Max 0193,19,69,Piece,774.77,992.07,92,Active
+194,Premium Fresh Food Max 0194,19,63,Box,481.98,665.47,70,Discontinued
+195,Daily Pet Supplies Pack 0195,15,73,Kg,316.95,429.25,37,Active
+196,Classic Electronics Mini 0196,7,75,Piece,392.96,523.83,13,Discontinued
+197,Ultra Beverages Plus 0197,2,37,Kg,2062.07,3140.4,62,Discontinued
+198,Value Sports Box 0198,13,11,Bottle,3423.17,5011.47,49,Active
+199,Fresh Kitchen Pack 0199,6,69,Piece,1983.5,2320.78,43,Discontinued
+200,Fresh Appliances Max 0200,18,55,Pack,2673.71,4151.87,24,Active
+201,Ultra Electronics Classic 0201,7,93,Piece,3834.48,4285.87,35,Active
+202,Premium Snacks Kit 0202,3,13,Bottle,2981.9,4012.27,10,Discontinued
+203,Premium Pet Supplies Box 0203,15,30,Liter,2712.61,4109.37,42,Active
+204,Eco Fresh Food Kit 0204,19,41,Pack,2900.05,4422.27,23,Active
+205,Advanced Toys Box 0205,14,39,Bottle,1397.51,1965.17,91,Discontinued
+206,Ultra Appliances Mini 0206,18,64,Pack,263.01,339.13,94,Discontinued
+207,Value Toys Max 0207,14,20,Box,1520.45,1826.26,33,Active
+208,Ultra Home Care Mini 0208,5,60,Liter,4576.26,6449.38,22,Discontinued
+209,Super Mobile Accessories Plus 0209,8,33,Piece,1040.58,1514.76,73,Active
+210,Premium Beverages Bottle 0210,2,35,Box,1904.52,2728.67,80,Active
+211,Premium Automotive Kit 0211,16,27,Box,4351.29,5583.27,99,Active
+212,Ultra Automotive Kit 0212,16,32,Liter,3487.26,5185.81,46,Active
+213,Daily Sports Plus 0213,13,60,Liter,2682.24,3480.46,68,Discontinued
+214,Fresh Personal Care Plus 0214,4,93,Pack,2363.37,3691.23,57,Active
+215,Value Fresh Food Classic 0215,19,29,Liter,3714.02,4118.55,97,Discontinued
+216,Advanced Footwear Kit 0216,10,20,Kg,1005.07,1232.73,75,Active
+217,Super Clothing Max 0217,9,98,Box,4113.31,6711.19,98,Active
+218,Value Kitchen Pack 0218,6,18,Liter,3609.96,4940.5,9,Active
+219,Fresh Beverages Bottle 0219,2,98,Bottle,61.73,72.57,24,Active
+220,Advanced Electronics Max 0220,7,65,Bottle,2296.37,2602.36,67,Active
+221,Value Groceries Set 0221,1,69,Liter,2771.67,3066.9,41,Active
+222,Smart Home Decor Bottle 0222,17,90,Piece,3379.94,5216.57,72,Active
+223,Eco Mobile Accessories Set 0223,8,25,Kg,3110.31,3853.15,15,Active
+224,Fresh Sports Set 0224,13,59,Bottle,2838.06,4667.55,15,Active
+225,Premium Snacks Pack 0225,3,52,Bottle,1914.94,2688.55,26,Active
+226,Classic Automotive Mini 0226,16,56,Piece,3235.19,4148.16,34,Active
+227,Daily Fresh Food Mini 0227,19,61,Liter,1377.34,2215.16,89,Active
+228,Smart Kitchen Pro 0228,6,41,Piece,107.82,130.89,43,Active
+229,Value Fresh Food Plus 0229,19,31,Kg,2846.48,4460.98,99,Active
+230,Classic Snacks Pro 0230,3,65,Box,3734.92,4818.88,14,Active
+231,Eco Packaged Food Pack 0231,20,99,Bottle,3080.91,4398.26,39,Discontinued
+232,Ultra Automotive Box 0232,16,30,Bottle,1798.38,2909.11,79,Discontinued
+233,Classic Snacks Bottle 0233,3,99,Pack,3104.52,4777.64,24,Discontinued
+234,Classic Home Care Pack 0234,5,95,Pack,1966.42,2553.17,61,Active
+235,Super Clothing Mini 0235,9,14,Liter,688.56,828.38,70,Discontinued
+236,Advanced Personal Care Classic 0236,4,4,Pack,475.41,667.87,54,Active
+237,Value Footwear Kit 0237,10,53,Liter,1957.36,2244.28,71,Active
+238,Super Sports Box 0238,13,22,Piece,720.04,911.3,26,Discontinued
+239,Eco Clothing Set 0239,9,54,Box,1519.77,2325.96,97,Discontinued
+240,Daily Packaged Food Pack 0240,20,79,Kg,1001.87,1161.0,47,Discontinued
+241,Advanced Stationery Box 0241,11,57,Pack,1693.64,2622.62,46,Active
+242,Eco Automotive Set 0242,16,41,Bottle,912.86,1204.09,93,Discontinued
+243,Ultra Fresh Food Plus 0243,19,32,Piece,1649.65,2068.93,77,Active
+244,Premium Fresh Food Max 0244,19,70,Bottle,924.24,1406.87,31,Discontinued
+245,Ultra Footwear Max 0245,10,89,Box,373.72,585.35,86,Active
+246,Ultra Mobile Accessories Bottle 0246,8,33,Kg,3303.55,4933.46,81,Discontinued
+247,Ultra Fresh Food Mini 0247,19,52,Piece,2685.81,4318.57,51,Active
+248,Smart Personal Care Classic 0248,4,99,Piece,1263.71,1852.07,77,Discontinued
+249,Fresh Stationery Mini 0249,11,56,Bottle,556.54,642.38,71,Active
+250,Advanced Pet Supplies Mini 0250,15,48,Box,1973.94,3009.84,49,Active
+251,Classic Automotive Bottle 0251,16,14,Bottle,1498.3,2406.72,23,Active
+252,Super Footwear Plus 0252,10,44,Kg,2293.0,2783.19,17,Discontinued
+253,Classic Pet Supplies Pack 0253,15,41,Pack,363.86,409.19,87,Active
+254,Smart Kitchen Plus 0254,6,95,Liter,1242.25,1485.67,59,Discontinued
+255,Ultra Mobile Accessories Pro 0255,8,52,Piece,3159.91,3799.83,99,Active
+256,Fresh Pet Supplies Kit 0256,15,76,Pack,2164.88,2386.67,95,Active
+257,Eco Fresh Food Plus 0257,19,14,Box,4003.53,5586.08,63,Active
+258,Eco Clothing Classic 0258,9,86,Kg,4317.3,6002.1,83,Discontinued
+259,Advanced Fresh Food Box 0259,19,15,Bottle,1759.19,2753.19,95,Active
+260,Classic Packaged Food Kit 0260,20,76,Pack,451.22,529.58,19,Active
+261,Advanced Beauty Box 0261,12,89,Liter,732.55,962.32,54,Discontinued
+262,Smart Kitchen Mini 0262,6,63,Box,3188.44,4723.32,67,Active
+263,Premium Home Care Plus 0263,5,24,Piece,1593.46,2148.06,67,Active
+264,Super Electronics Pro 0264,7,50,Bottle,4820.23,6642.23,67,Discontinued
+265,Fresh Pet Supplies Set 0265,15,63,Piece,861.25,1215.2,40,Active
+266,Super Appliances Mini 0266,18,37,Liter,866.0,1170.42,19,Active
+267,Value Clothing Pack 0267,9,100,Bottle,2729.24,4489.58,61,Active
+268,Fresh Toys Set 0268,14,14,Piece,3687.86,5382.5,62,Active
+269,Fresh Beauty Kit 0269,12,12,Bottle,2212.18,3642.75,80,Active
+270,Fresh Packaged Food Kit 0270,20,81,Piece,2157.99,3105.1,77,Active
+271,Daily Appliances Set 0271,18,36,Liter,2996.38,3573.51,39,Active
+272,Daily Home Care Box 0272,5,97,Bottle,3934.88,6316.75,21,Active
+273,Ultra Home Care Max 0273,5,92,Box,1630.82,2015.95,78,Active
+274,Classic Toys Pro 0274,14,49,Liter,2276.4,3297.35,100,Active
+275,Premium Beauty Bottle 0275,12,59,Bottle,4752.76,6083.58,63,Active
+276,Fresh Snacks Max 0276,3,69,Pack,2006.65,3275.8,46,Active
+277,Super Stationery Plus 0277,11,71,Bottle,2902.33,4096.29,11,Active
+278,Classic Personal Care Box 0278,4,81,Kg,3925.93,5310.88,63,Active
+279,Daily Toys Box 0279,14,26,Pack,4978.6,7966.63,16,Active
+280,Smart Clothing Pack 0280,9,11,Kg,1878.06,2999.43,85,Active
+281,Premium Mobile Accessories Kit 0281,8,55,Kg,3287.76,4889.01,14,Active
+282,Premium Fresh Food Plus 0282,19,29,Piece,2611.64,3512.1,59,Active
+283,Classic Automotive Bottle 0283,16,10,Pack,1167.87,1342.04,52,Active
+284,Smart Home Care Box 0284,5,49,Piece,3874.1,5866.3,72,Active
+285,Fresh Packaged Food Box 0285,20,84,Kg,845.66,1093.57,83,Discontinued
+286,Classic Electronics Classic 0286,7,12,Bottle,4486.07,5280.14,54,Active
+287,Classic Toys Kit 0287,14,41,Liter,3961.65,4897.72,81,Active
+288,Advanced Groceries Mini 0288,1,85,Box,4382.86,5316.39,100,Discontinued
+289,Fresh Footwear Max 0289,10,83,Kg,301.21,480.08,19,Active
+290,Premium Automotive Plus 0290,16,82,Pack,2981.83,4146.41,21,Discontinued
+291,Super Fresh Food Bottle 0291,19,54,Piece,1846.1,2724.14,80,Active
+292,Ultra Groceries Mini 0292,1,34,Pack,1102.24,1771.76,85,Discontinued
+293,Value Toys Classic 0293,14,90,Box,2029.32,2947.17,40,Active
+294,Smart Footwear Mini 0294,10,11,Pack,2571.18,3115.65,55,Active
+295,Fresh Footwear Pack 0295,10,90,Box,2204.31,3580.65,16,Discontinued
+296,Smart Personal Care Bottle 0296,4,59,Piece,3073.12,3473.44,95,Active
+297,Value Groceries Set 0297,1,21,Box,2497.17,3223.07,52,Active
+298,Premium Clothing Plus 0298,9,94,Kg,4435.48,6760.94,39,Active
+299,Super Clothing Max 0299,9,92,Liter,4876.0,7046.52,51,Active
+300,Classic Automotive Classic 0300,16,73,Bottle,859.4,1019.7,97,Active
+301,Premium Mobile Accessories Kit 0301,8,95,Piece,2558.86,2876.72,65,Active
+302,Premium Sports Mini 0302,13,20,Bottle,919.44,1497.02,99,Discontinued
+303,Eco Mobile Accessories Set 0303,8,42,Piece,1263.87,2026.89,78,Active
+304,Fresh Personal Care Mini 0304,4,65,Piece,3376.43,3811.89,56,Active
+305,Classic Pet Supplies Mini 0305,15,37,Kg,3874.43,4923.95,6,Active
+306,Advanced Electronics Kit 0306,7,38,Kg,2832.12,3588.72,52,Discontinued
+307,Fresh Electronics Box 0307,7,94,Piece,4505.2,6840.09,57,Active
+308,Premium Mobile Accessories Plus 0308,8,70,Piece,1751.73,2735.79,89,Discontinued
+309,Ultra Footwear Max 0309,10,14,Piece,1049.82,1722.45,23,Active
+310,Value Snacks Pro 0310,3,6,Bottle,4608.73,7344.05,52,Discontinued
+311,Ultra Snacks Bottle 0311,3,75,Liter,505.02,592.61,77,Active
+312,Daily Toys Plus 0312,14,85,Kg,4822.16,5932.34,94,Active
+313,Fresh Stationery Box 0313,11,58,Liter,1381.62,1576.54,18,Active
+314,Classic Personal Care Mini 0314,4,22,Pack,2264.35,2881.88,31,Discontinued
+315,Smart Footwear Set 0315,10,60,Bottle,1347.09,1570.64,94,Active
+316,Eco Electronics Pro 0316,7,42,Liter,767.17,1143.96,11,Active
+317,Super Clothing Mini 0317,9,23,Bottle,184.48,243.96,75,Active
+318,Classic Personal Care Pack 0318,4,60,Piece,536.48,824.35,33,Active
+319,Classic Electronics Classic 0319,7,52,Liter,1880.03,2719.77,38,Active
+320,Smart Groceries Bottle 0320,1,9,Pack,1012.82,1473.95,20,Active
+321,Ultra Pet Supplies Max 0321,15,7,Piece,864.91,1224.4,53,Discontinued
+322,Daily Kitchen Max 0322,6,46,Box,1097.14,1319.79,9,Active
+323,Premium Footwear Bottle 0323,10,64,Pack,2077.6,2914.62,54,Active
+324,Fresh Toys Mini 0324,14,26,Piece,3223.98,4959.96,53,Active
+325,Advanced Automotive Mini 0325,16,70,Pack,3913.73,5045.65,54,Active
+326,Daily Kitchen Pack 0326,6,4,Kg,1614.82,1970.82,72,Active
+327,Fresh Fresh Food Set 0327,19,30,Liter,4870.68,5626.0,99,Active
+328,Eco Mobile Accessories Box 0328,8,74,Box,4237.13,6519.1,35,Active
+329,Advanced Beauty Classic 0329,12,76,Box,170.19,252.78,77,Active
+330,Classic Automotive Pack 0330,16,70,Box,1565.99,2145.0,82,Active
+331,Advanced Groceries Kit 0331,1,68,Box,2405.61,3085.08,48,Active
+332,Smart Stationery Bottle 0332,11,8,Liter,138.91,197.62,51,Active
+333,Classic Beauty Plus 0333,12,91,Pack,4711.36,6207.58,46,Active
+334,Super Kitchen Plus 0334,6,94,Box,4745.01,7286.03,95,Active
+335,Daily Mobile Accessories Set 0335,8,86,Box,2957.08,3537.98,27,Active
+336,Advanced Fresh Food Pack 0336,19,51,Box,4258.26,6489.4,82,Active
+337,Super Packaged Food Box 0337,20,29,Pack,3209.04,3713.7,100,Active
+338,Classic Mobile Accessories Plus 0338,8,45,Kg,4912.43,5857.28,6,Active
+339,Classic Electronics Pack 0339,7,32,Piece,3475.09,4492.47,54,Discontinued
+340,Ultra Toys Plus 0340,14,22,Liter,4426.22,6069.21,53,Active
+341,Smart Automotive Max 0341,16,74,Piece,3265.32,4825.94,9,Active
+342,Eco Groceries Box 0342,1,41,Kg,1327.8,1537.06,25,Active
+343,Super Appliances Pack 0343,18,12,Kg,1709.61,2807.01,88,Active
+344,Fresh Packaged Food Kit 0344,20,56,Kg,810.81,937.05,94,Active
+345,Advanced Footwear Mini 0345,10,39,Kg,1210.61,1364.72,24,Active
+346,Advanced Beauty Max 0346,12,1,Box,2155.2,2719.87,17,Active
+347,Super Electronics Bottle 0347,7,22,Pack,3201.81,5242.59,55,Discontinued
+348,Ultra Automotive Box 0348,16,85,Pack,1347.07,1957.33,53,Active
+349,Daily Kitchen Kit 0349,6,58,Pack,251.75,337.81,77,Active
+350,Eco Home Care Mini 0350,5,97,Kg,3491.46,4026.3,80,Active
+351,Ultra Appliances Mini 0351,18,8,Bottle,4208.76,6524.1,65,Active
+352,Premium Automotive Mini 0352,16,39,Liter,422.41,674.39,71,Active
+353,Smart Personal Care Kit 0353,4,97,Box,2261.73,3668.49,21,Active
+354,Smart Toys Classic 0354,14,11,Pack,4941.75,6619.31,45,Active
+355,Daily Snacks Mini 0355,3,50,Kg,2795.13,3923.33,6,Discontinued
+356,Advanced Personal Care Bottle 0356,4,54,Piece,773.72,1092.2,77,Active
+357,Daily Footwear Pro 0357,10,69,Bottle,4404.27,6971.26,67,Discontinued
+358,Advanced Beverages Pro 0358,2,23,Piece,1398.81,1649.36,55,Active
+359,Eco Mobile Accessories Pack 0359,8,7,Pack,3736.38,6002.34,43,Active
+360,Fresh Clothing Box 0360,9,63,Pack,4295.43,6342.93,100,Discontinued
+361,Classic Stationery Kit 0361,11,35,Kg,3652.13,5232.55,32,Discontinued
+362,Premium Automotive Mini 0362,16,98,Box,2597.01,3390.79,13,Active
+363,Advanced Home Decor Pack 0363,17,52,Box,704.18,1104.3,29,Active
+364,Eco Beverages Kit 0364,2,32,Pack,194.36,219.2,52,Discontinued
+365,Premium Home Decor Kit 0365,17,51,Pack,3187.99,3723.99,67,Discontinued
+366,Smart Kitchen Set 0366,6,61,Bottle,2946.79,3808.34,93,Active
+367,Advanced Footwear Kit 0367,10,4,Box,1951.23,2321.18,87,Active
+368,Premium Electronics Max 0368,7,35,Box,3268.39,4517.91,87,Active
+369,Daily Packaged Food Set 0369,20,2,Kg,1142.14,1638.5,53,Active
+370,Value Pet Supplies Classic 0370,15,33,Kg,1114.5,1411.16,79,Active
+371,Eco Groceries Mini 0371,1,66,Bottle,4997.16,8153.2,81,Active
+372,Daily Footwear Plus 0372,10,88,Pack,567.28,643.93,38,Active
+373,Premium Electronics Classic 0373,7,20,Kg,2600.95,3204.8,89,Active
+374,Daily Home Care Set 0374,5,93,Kg,156.51,214.98,56,Discontinued
+375,Fresh Beverages Plus 0375,2,75,Bottle,3549.1,5020.64,96,Active
+376,Eco Appliances Mini 0376,18,82,Pack,3930.94,6283.96,26,Active
+377,Value Footwear Box 0377,10,13,Bottle,2369.78,3572.46,47,Active
+378,Ultra Mobile Accessories Plus 0378,8,46,Pack,1139.94,1800.29,38,Active
+379,Advanced Pet Supplies Classic 0379,15,16,Liter,2368.57,3734.09,14,Discontinued
+380,Value Electronics Set 0380,7,65,Kg,625.49,922.21,11,Active
+381,Super Home Care Box 0381,5,26,Pack,1733.07,2847.36,96,Active
+382,Eco Snacks Pack 0382,3,63,Piece,1683.17,2764.86,62,Active
+383,Smart Electronics Max 0383,7,98,Piece,3874.51,5490.0,21,Discontinued
+384,Premium Toys Pack 0384,14,52,Liter,2162.26,2946.23,30,Active
+385,Premium Groceries Pack 0385,1,42,Bottle,3791.53,5278.07,98,Active
+386,Classic Mobile Accessories Pro 0386,8,89,Liter,4388.62,5580.79,80,Active
+387,Daily Kitchen Max 0387,6,9,Bottle,4124.5,5213.41,71,Active
+388,Super Toys Plus 0388,14,88,Box,4977.5,6413.52,26,Discontinued
+389,Fresh Groceries Pack 0389,1,30,Liter,1144.88,1879.53,69,Active
+390,Ultra Personal Care Set 0390,4,47,Liter,3564.22,5473.47,84,Active
+391,Premium Packaged Food Pack 0391,20,7,Bottle,3319.99,4845.4,19,Discontinued
+392,Smart Pet Supplies Kit 0392,15,49,Bottle,644.27,798.25,92,Active
+393,Daily Footwear Classic 0393,10,54,Liter,3318.47,4859.45,94,Active
+394,Daily Toys Bottle 0394,14,14,Piece,2572.58,3703.83,68,Active
+395,Fresh Packaged Food Plus 0395,20,26,Bottle,3896.46,6068.05,57,Active
+396,Super Kitchen Plus 0396,6,6,Box,2754.25,4408.72,5,Active
+397,Smart Snacks Bottle 0397,3,15,Liter,4181.1,6137.7,14,Active
+398,Daily Clothing Set 0398,9,83,Kg,1178.87,1937.79,11,Active
+399,Eco Kitchen Pro 0399,6,6,Bottle,4265.68,5537.36,19,Active
+400,Smart Beverages Plus 0400,2,2,Pack,4264.43,6246.73,61,Active
+401,Ultra Snacks Pro 0401,3,48,Kg,4080.37,4898.8,39,Discontinued
+402,Classic Automotive Box 0402,16,54,Bottle,3254.77,5006.81,97,Active
+403,Advanced Kitchen Max 0403,6,14,Box,2097.66,2988.98,83,Discontinued
+404,Smart Beauty Max 0404,12,79,Kg,173.22,255.75,19,Discontinued
+405,Premium Pet Supplies Mini 0405,15,6,Bottle,344.78,503.46,78,Active
+406,Classic Stationery Pro 0406,11,67,Bottle,2629.82,3906.12,98,Active
+407,Smart Automotive Mini 0407,16,45,Liter,3328.64,4835.76,11,Active
+408,Smart Kitchen Bottle 0408,6,65,Kg,4248.76,6664.3,46,Active
+409,Ultra Stationery Pro 0409,11,36,Box,280.24,342.59,15,Discontinued
+410,Super Pet Supplies Plus 0410,15,74,Piece,2257.05,3546.11,68,Active
+411,Premium Personal Care Bottle 0411,4,52,Liter,2079.32,2924.4,84,Active
+412,Eco Home Decor Plus 0412,17,72,Piece,1058.05,1554.6,33,Discontinued
+413,Eco Stationery Max 0413,11,72,Piece,3844.06,5496.9,17,Active
+414,Daily Groceries Mini 0414,1,44,Liter,1795.04,2600.14,52,Active
+415,Ultra Beverages Bottle 0415,2,22,Pack,2477.34,3844.86,83,Active
+416,Super Electronics Kit 0416,7,16,Bottle,4653.17,6124.0,48,Active
+417,Advanced Toys Bottle 0417,14,6,Kg,4635.33,7233.93,63,Active
+418,Ultra Automotive Classic 0418,16,1,Kg,2665.91,3003.72,70,Active
+419,Ultra Fresh Food Classic 0419,19,23,Liter,3660.56,4285.09,46,Discontinued
+420,Daily Toys Pro 0420,14,78,Pack,4582.07,6961.57,42,Discontinued
+421,Value Home Care Set 0421,5,18,Bottle,2081.34,3090.81,75,Active
+422,Daily Appliances Plus 0422,18,81,Bottle,1110.19,1349.26,21,Active
+423,Classic Home Decor Plus 0423,17,70,Liter,3480.73,4445.97,66,Discontinued
+424,Premium Appliances Mini 0424,18,37,Piece,4391.06,5850.26,8,Discontinued
+425,Smart Home Care Set 0425,5,7,Bottle,3361.16,4066.82,37,Active
+426,Value Beverages Pack 0426,2,89,Pack,3928.26,4761.84,62,Active
+427,Value Packaged Food Pro 0427,20,87,Box,3705.28,5838.27,70,Active
+428,Eco Beverages Mini 0428,2,49,Piece,1956.15,3181.06,6,Active
+429,Super Electronics Kit 0429,7,80,Bottle,4348.18,6840.75,95,Active
+430,Fresh Fresh Food Set 0430,19,70,Kg,3700.1,4469.94,27,Active
+431,Premium Kitchen Pro 0431,6,23,Pack,3683.35,4293.48,76,Active
+432,Eco Home Care Max 0432,5,21,Bottle,2932.41,3636.95,24,Active
+433,Advanced Home Care Set 0433,5,42,Kg,2996.5,4571.2,78,Active
+434,Smart Snacks Mini 0434,3,91,Piece,1609.76,1965.48,69,Active
+435,Fresh Toys Kit 0435,14,70,Bottle,2699.07,3105.47,47,Active
+436,Value Beauty Max 0436,12,38,Liter,1115.67,1689.08,88,Active
+437,Advanced Personal Care Classic 0437,4,86,Box,1749.66,2155.92,10,Active
+438,Daily Sports Pack 0438,13,15,Liter,1947.8,2721.33,52,Discontinued
+439,Eco Automotive Mini 0439,16,6,Piece,1503.28,2192.29,17,Active
+440,Fresh Appliances Pro 0440,18,69,Piece,66.43,75.47,31,Discontinued
+441,Eco Snacks Pack 0441,3,96,Piece,3439.64,3828.54,14,Active
+442,Fresh Kitchen Set 0442,6,33,Kg,2803.68,3970.65,54,Discontinued
+443,Classic Sports Mini 0443,13,56,Piece,1602.53,2106.09,87,Active
+444,Value Fresh Food Bottle 0444,19,6,Pack,3513.38,4004.99,92,Active
+445,Ultra Packaged Food Pro 0445,20,12,Bottle,1429.14,2300.46,8,Discontinued
+446,Value Kitchen Set 0446,6,69,Bottle,1122.73,1696.12,23,Active
+447,Classic Beauty Pack 0447,12,2,Piece,2781.02,3908.14,78,Discontinued
+448,Eco Appliances Kit 0448,18,71,Kg,4736.49,6003.88,87,Active
+449,Fresh Kitchen Bottle 0449,6,24,Box,1127.32,1757.62,90,Active
+450,Classic Appliances Set 0450,18,60,Piece,3234.03,3687.54,30,Discontinued
+451,Classic Stationery Set 0451,11,46,Liter,667.23,974.5,13,Active
+452,Daily Stationery Classic 0452,11,63,Box,2269.71,3266.09,77,Active
+453,Fresh Stationery Pro 0453,11,55,Pack,868.14,1104.51,51,Active
+454,Daily Stationery Max 0454,11,62,Liter,2330.36,3023.19,18,Active
+455,Smart Packaged Food Mini 0455,20,11,Box,4213.71,6625.18,38,Active
+456,Advanced Snacks Classic 0456,3,3,Kg,4252.45,6154.97,80,Active
+457,Value Beverages Max 0457,2,71,Bottle,1325.26,2109.41,24,Active
+458,Daily Sports Box 0458,13,29,Kg,4460.44,6352.92,69,Active
+459,Advanced Sports Box 0459,13,47,Liter,2525.77,3698.92,22,Discontinued
+460,Smart Kitchen Max 0460,6,23,Pack,2844.8,4014.57,10,Active
+461,Premium Automotive Kit 0461,16,30,Liter,342.42,446.24,51,Discontinued
+462,Eco Automotive Bottle 0462,16,59,Bottle,4411.31,4949.26,71,Active
+463,Ultra Clothing Plus 0463,9,75,Liter,2735.42,3270.52,88,Active
+464,Value Home Decor Pro 0464,17,33,Pack,1900.35,3038.63,49,Discontinued
+465,Super Automotive Box 0465,16,78,Box,62.79,99.53,14,Active
+466,Classic Electronics Kit 0466,7,20,Kg,958.92,1245.85,47,Active
+467,Smart Automotive Pro 0467,16,87,Piece,2409.71,2929.94,36,Active
+468,Value Home Care Pack 0468,5,74,Liter,2973.97,3491.73,23,Active
+469,Ultra Kitchen Classic 0469,6,34,Liter,4614.56,6387.25,86,Active
+470,Super Footwear Max 0470,10,11,Box,1106.47,1586.22,33,Discontinued
+471,Smart Packaged Food Classic 0471,20,19,Bottle,3979.24,6172.79,70,Active
+472,Advanced Kitchen Classic 0472,6,93,Piece,3437.39,5524.89,34,Discontinued
+473,Value Sports Pro 0473,13,17,Box,569.59,689.94,82,Active
+474,Value Kitchen Mini 0474,6,61,Piece,4510.99,6450.25,16,Discontinued
+475,Ultra Home Care Mini 0475,5,78,Kg,2710.25,2983.06,52,Active
+476,Ultra Home Decor Plus 0476,17,55,Liter,1170.55,1804.13,99,Active
+477,Classic Toys Set 0477,14,18,Liter,1294.95,1969.91,74,Discontinued
+478,Premium Clothing Classic 0478,9,25,Liter,57.18,86.28,20,Active
+479,Ultra Sports Plus 0479,13,84,Piece,1050.93,1620.91,24,Discontinued
+480,Advanced Fresh Food Plus 0480,19,33,Liter,1328.68,1853.32,40,Discontinued
+481,Smart Electronics Plus 0481,7,53,Liter,2773.96,3902.02,76,Discontinued
+482,Ultra Clothing Box 0482,9,40,Bottle,2900.93,4426.26,20,Active
+483,Value Pet Supplies Pro 0483,15,90,Pack,4747.75,5484.38,75,Active
+484,Classic Kitchen Box 0484,6,50,Kg,4823.91,5320.34,81,Discontinued
+485,Advanced Snacks Pack 0485,3,9,Bottle,1337.57,1744.14,54,Discontinued
+486,Advanced Packaged Food Pack 0486,20,84,Box,2619.4,3906.53,86,Discontinued
+487,Value Pet Supplies Set 0487,15,2,Box,1032.48,1508.75,9,Active
+488,Premium Packaged Food Box 0488,20,22,Piece,3379.9,4386.63,40,Discontinued
+489,Value Beauty Pack 0489,12,86,Bottle,1993.86,2835.95,95,Active
+490,Advanced Snacks Plus 0490,3,71,Pack,1443.93,2247.29,40,Active
+491,Premium Packaged Food Set 0491,20,25,Box,2290.15,3027.98,57,Active
+492,Classic Appliances Mini 0492,18,10,Pack,2530.75,3257.03,73,Active
+493,Eco Pet Supplies Max 0493,15,49,Bottle,2828.95,4309.85,63,Active
+494,Fresh Automotive Kit 0494,16,15,Pack,1311.36,1718.5,57,Active
+495,Fresh Home Decor Set 0495,17,69,Piece,78.32,122.0,56,Active
+496,Eco Snacks Kit 0496,3,71,Liter,4659.04,6346.1,39,Active
+497,Fresh Electronics Set 0497,7,64,Box,3693.45,4539.89,34,Active
+498,Classic Mobile Accessories Bottle 0498,8,80,Bottle,1799.46,2750.32,89,Discontinued
+499,Premium Packaged Food Max 0499,20,1,Pack,3828.29,5351.22,84,Active
+500,Value Automotive Set 0500,16,74,Kg,4347.78,5956.21,33,Active
+501,Value Beverages Pack 0501,2,68,Liter,4002.37,5455.53,49,Discontinued
+502,Super Kitchen Plus 0502,6,59,Bottle,4883.24,7246.9,6,Active
+503,Advanced Electronics Set 0503,7,49,Box,2917.61,3731.59,75,Active
+504,Eco Mobile Accessories Box 0504,8,35,Kg,2372.59,3409.88,59,Active
+505,Ultra Toys Set 0505,14,90,Kg,3768.41,4901.92,28,Active
+506,Daily Fresh Food Kit 0506,19,88,Liter,1165.98,1346.62,60,Discontinued
+507,Super Electronics Pack 0507,7,19,Box,4006.19,6034.12,58,Discontinued
+508,Super Home Care Set 0508,5,81,Pack,2599.52,3889.68,76,Active
+509,Daily Sports Max 0509,13,13,Bottle,3462.0,3922.52,17,Discontinued
+510,Daily Stationery Plus 0510,11,34,Piece,1823.98,2568.51,57,Active
+511,Advanced Beauty Mini 0511,12,87,Box,4816.69,5825.43,41,Active
+512,Super Stationery Bottle 0512,11,87,Kg,2566.91,3917.39,83,Active
+513,Eco Pet Supplies Pro 0513,15,81,Bottle,4784.27,7547.39,83,Discontinued
+514,Eco Snacks Set 0514,3,11,Bottle,835.14,1023.48,39,Discontinued
+515,Advanced Clothing Mini 0515,9,57,Kg,3911.44,6322.15,57,Active
+516,Daily Kitchen Bottle 0516,6,3,Box,651.45,800.66,26,Discontinued
+517,Value Personal Care Pack 0517,4,13,Piece,347.05,549.48,55,Active
+518,Ultra Personal Care Set 0518,4,34,Box,3101.97,3556.01,36,Active
+519,Smart Pet Supplies Pack 0519,15,81,Piece,658.27,914.8,89,Active
+520,Daily Stationery Mini 0520,11,61,Kg,2351.95,3713.72,22,Active
+521,Advanced Fresh Food Pro 0521,19,77,Liter,2299.02,3475.89,86,Active
+522,Super Beauty Set 0522,12,62,Pack,2712.15,4183.73,57,Active
+523,Smart Home Care Plus 0523,5,39,Pack,82.46,114.44,65,Active
+524,Ultra Automotive Set 0524,16,97,Liter,2401.02,2653.18,34,Active
+525,Ultra Appliances Pro 0525,18,48,Box,967.2,1533.19,25,Discontinued
+526,Fresh Sports Mini 0526,13,29,Liter,1337.01,1781.21,93,Active
+527,Ultra Footwear Kit 0527,10,84,Piece,3722.35,5750.45,28,Active
+528,Daily Footwear Classic 0528,10,15,Kg,3195.36,4600.52,29,Active
+529,Smart Groceries Bottle 0529,1,20,Pack,276.67,385.74,39,Active
+530,Premium Pet Supplies Max 0530,15,94,Box,70.77,81.36,48,Discontinued
+531,Premium Footwear Plus 0531,10,64,Piece,4989.88,6761.42,23,Active
+532,Smart Clothing Kit 0532,9,100,Pack,1980.34,2770.01,53,Active
+533,Super Personal Care Kit 0533,4,99,Bottle,3581.97,4698.25,9,Active
+534,Fresh Pet Supplies Max 0534,15,95,Kg,3861.85,5354.94,92,Active
+535,Value Stationery Mini 0535,11,21,Piece,3156.95,3545.89,37,Discontinued
+536,Fresh Footwear Bottle 0536,10,26,Box,1821.32,2055.63,86,Discontinued
+537,Classic Stationery Pro 0537,11,2,Box,861.78,1078.82,6,Active
+538,Eco Fresh Food Bottle 0538,19,89,Box,2392.1,3415.72,25,Discontinued
+539,Premium Snacks Pack 0539,3,88,Pack,3104.66,5004.61,87,Active
+540,Value Appliances Plus 0540,18,14,Kg,655.36,804.76,98,Active
+541,Daily Groceries Pack 0541,1,89,Kg,1907.51,2858.25,95,Discontinued
+542,Advanced Appliances Box 0542,18,38,Liter,2727.39,3735.3,49,Active
+543,Value Pet Supplies Box 0543,15,36,Piece,4342.28,6206.31,72,Active
+544,Super Pet Supplies Pack 0544,15,38,Bottle,4102.51,5734.83,69,Discontinued
+545,Advanced Kitchen Kit 0545,6,3,Pack,3110.08,4043.85,97,Active
+546,Value Appliances Box 0546,18,50,Liter,973.65,1436.89,41,Active
+547,Classic Toys Pack 0547,14,83,Box,1630.46,1879.82,27,Active
+548,Advanced Electronics Pro 0548,7,14,Bottle,2442.29,2819.17,67,Active
+549,Premium Beverages Kit 0549,2,47,Bottle,1126.99,1684.64,67,Active
+550,Ultra Pet Supplies Plus 0550,15,82,Bottle,331.68,466.64,12,Active
+551,Classic Home Decor Kit 0551,17,6,Liter,3679.47,5736.11,17,Active
+552,Fresh Mobile Accessories Classic 0552,8,69,Bottle,1945.1,2346.21,27,Discontinued
+553,Super Personal Care Pro 0553,4,99,Piece,3203.96,4155.15,26,Active
+554,Value Appliances Classic 0554,18,52,Kg,2538.32,3710.12,50,Active
+555,Ultra Appliances Plus 0555,18,42,Liter,4228.92,5610.88,35,Active
+556,Eco Sports Max 0556,13,99,Kg,2764.69,4173.35,55,Active
+557,Daily Beverages Pack 0557,2,37,Pack,2990.94,4141.51,33,Active
+558,Daily Stationery Mini 0558,11,3,Liter,3864.47,6255.96,76,Active
+559,Daily Personal Care Plus 0559,4,5,Liter,2318.04,2748.87,36,Active
+560,Fresh Clothing Bottle 0560,9,39,Bottle,486.77,642.48,46,Discontinued
+561,Advanced Kitchen Bottle 0561,6,63,Liter,4133.76,6114.98,87,Active
+562,Premium Beverages Plus 0562,2,94,Pack,4047.46,5301.57,60,Discontinued
+563,Advanced Personal Care Pack 0563,4,99,Bottle,1156.79,1687.79,85,Discontinued
+564,Advanced Beverages Box 0564,2,40,Pack,2636.19,3362.79,69,Active
+565,Super Home Care Classic 0565,5,7,Liter,3377.97,5568.76,69,Active
+566,Smart Mobile Accessories Plus 0566,8,56,Piece,1470.22,1936.1,65,Active
+567,Ultra Appliances Box 0567,18,52,Box,1334.91,1761.0,66,Active
+568,Advanced Automotive Mini 0568,16,51,Box,3271.67,3951.7,36,Active
+569,Advanced Clothing Bottle 0569,9,100,Piece,2167.43,3200.44,90,Discontinued
+570,Advanced Toys Pack 0570,14,47,Pack,1761.09,2247.87,26,Active
+571,Fresh Packaged Food Kit 0571,20,57,Bottle,3127.22,4197.53,52,Active
+572,Advanced Snacks Box 0572,3,15,Pack,3705.72,4571.66,6,Active
+573,Fresh Personal Care Mini 0573,4,40,Box,2266.81,2521.85,31,Active
+574,Premium Appliances Pro 0574,18,62,Liter,3126.52,5145.52,89,Active
+575,Advanced Clothing Set 0575,9,22,Piece,328.75,397.91,64,Active
+576,Eco Snacks Bottle 0576,3,50,Piece,3312.05,4850.96,42,Discontinued
+577,Eco Mobile Accessories Max 0577,8,49,Liter,2557.45,3811.44,73,Active
+578,Premium Kitchen Pack 0578,6,26,Box,2518.23,3404.38,72,Active
+579,Eco Stationery Plus 0579,11,63,Pack,1985.2,2355.15,85,Active
+580,Daily Mobile Accessories Pro 0580,8,65,Piece,1401.12,1589.02,76,Active
+581,Smart Mobile Accessories Bottle 0581,8,20,Bottle,1728.68,2275.06,53,Active
+582,Daily Toys Classic 0582,14,31,Pack,2877.31,3839.93,62,Active
+583,Fresh Electronics Box 0583,7,84,Pack,718.73,1004.6,93,Active
+584,Smart Toys Plus 0584,14,99,Piece,751.41,1212.15,76,Active
+585,Premium Kitchen Plus 0585,6,41,Kg,4202.43,4959.03,57,Active
+586,Daily Pet Supplies Box 0586,15,96,Box,4670.83,7434.89,18,Active
+587,Daily Kitchen Classic 0587,6,4,Liter,3819.36,5486.85,83,Active
+588,Classic Packaged Food Max 0588,20,30,Box,1177.63,1312.29,69,Discontinued
+589,Smart Beauty Box 0589,12,24,Box,4265.08,5844.42,33,Active
+590,Ultra Toys Kit 0590,14,98,Bottle,4845.01,7795.57,90,Active
+591,Super Electronics Classic 0591,7,9,Kg,910.08,1478.96,93,Active
+592,Advanced Pet Supplies Pro 0592,15,32,Bottle,2154.95,3290.43,45,Discontinued
+593,Premium Packaged Food Mini 0593,20,96,Piece,2872.51,4006.83,62,Discontinued
+594,Premium Beverages Mini 0594,2,32,Kg,2607.95,3436.2,71,Active
+595,Daily Electronics Max 0595,7,38,Box,2214.58,3513.25,59,Active
+596,Super Packaged Food Max 0596,20,7,Piece,3459.07,5524.21,97,Active
+597,Value Kitchen Box 0597,6,100,Kg,2939.68,4679.62,57,Active
+598,Fresh Pet Supplies Max 0598,15,4,Piece,919.03,1309.32,37,Active
+599,Super Kitchen Plus 0599,6,92,Piece,3674.31,4226.03,72,Discontinued
+600,Ultra Home Decor Pack 0600,17,79,Box,4750.28,6214.66,47,Active
+601,Ultra Kitchen Set 0601,6,19,Pack,918.97,1370.76,98,Discontinued
+602,Fresh Footwear Pack 0602,10,81,Liter,928.06,1479.51,37,Active
+603,Premium Pet Supplies Classic 0603,15,64,Kg,4281.39,5989.35,35,Active
+604,Classic Fresh Food Classic 0604,19,85,Liter,2394.29,3173.83,5,Active
+605,Fresh Appliances Pack 0605,18,36,Box,3110.24,4375.02,23,Active
+606,Advanced Beauty Classic 0606,12,5,Pack,752.51,841.18,47,Active
+607,Daily Beverages Classic 0607,2,14,Bottle,2102.28,2518.61,93,Active
+608,Classic Pet Supplies Set 0608,15,96,Pack,2907.46,4687.74,52,Discontinued
+609,Daily Snacks Max 0609,3,98,Box,2153.8,3021.26,20,Active
+610,Fresh Stationery Classic 0610,11,68,Piece,2086.38,2535.82,18,Active
+611,Daily Automotive Pro 0611,16,93,Liter,3452.61,5571.27,45,Active
+612,Smart Home Decor Classic 0612,17,74,Liter,4975.27,6441.08,68,Discontinued
+613,Daily Automotive Kit 0613,16,24,Piece,4421.81,5429.97,20,Active
+614,Fresh Pet Supplies Classic 0614,15,81,Kg,3989.76,6007.01,57,Active
+615,Premium Stationery Kit 0615,11,45,Bottle,2815.27,4083.91,41,Active
+616,Premium Snacks Bottle 0616,3,40,Bottle,1522.41,2135.17,47,Active
+617,Smart Sports Kit 0617,13,93,Pack,2857.54,4652.25,48,Discontinued
+618,Super Automotive Mini 0618,16,5,Pack,3238.89,4420.51,64,Discontinued
+619,Eco Beverages Mini 0619,2,67,Liter,1517.74,2274.68,7,Active
+620,Eco Fresh Food Bottle 0620,19,88,Box,1678.64,2692.37,40,Active
+621,Advanced Stationery Classic 0621,11,49,Kg,3143.76,4914.71,28,Active
+622,Daily Footwear Pro 0622,10,91,Piece,4293.36,6398.88,68,Active
+623,Value Beauty Set 0623,12,58,Box,4152.4,5258.79,19,Active
+624,Value Beverages Pack 0624,2,100,Kg,1034.43,1190.56,69,Active
+625,Value Electronics Set 0625,7,44,Pack,4620.47,6943.84,23,Active
+626,Premium Home Decor Max 0626,17,87,Kg,4963.82,6020.38,96,Active
+627,Advanced Groceries Bottle 0627,1,40,Pack,4663.72,6892.41,64,Active
+628,Premium Personal Care Classic 0628,4,67,Pack,3837.92,5795.47,86,Active
+629,Eco Stationery Max 0629,11,26,Bottle,986.95,1235.82,20,Active
+630,Advanced Home Care Mini 0630,5,21,Liter,1389.98,1540.64,18,Active
+631,Daily Appliances Classic 0631,18,45,Box,2760.35,3447.89,26,Active
+632,Premium Footwear Box 0632,10,79,Piece,4464.45,6238.25,65,Active
+633,Smart Personal Care Classic 0633,4,50,Liter,297.39,396.88,85,Discontinued
+634,Value Packaged Food Bottle 0634,20,46,Kg,1582.83,2452.74,77,Active
+635,Super Snacks Max 0635,3,90,Box,2357.33,3183.74,33,Active
+636,Eco Packaged Food Plus 0636,20,34,Kg,4566.92,6008.43,67,Active
+637,Smart Snacks Set 0637,3,61,Pack,591.05,805.75,82,Active
+638,Classic Home Decor Plus 0638,17,14,Liter,2046.26,3054.76,88,Active
+639,Fresh Footwear Classic 0639,10,69,Box,2321.05,3307.02,75,Active
+640,Advanced Automotive Pro 0640,16,50,Kg,358.32,435.19,77,Active
+641,Classic Appliances Classic 0641,18,89,Kg,1203.69,1762.73,19,Discontinued
+642,Daily Stationery Pro 0642,11,72,Piece,515.34,693.06,81,Active
+643,Premium Packaged Food Bottle 0643,20,99,Box,4104.73,5254.36,22,Active
+644,Ultra Home Care Classic 0644,5,85,Liter,771.61,1074.23,62,Active
+645,Daily Electronics Pro 0645,7,88,Bottle,4390.8,5553.72,49,Active
+646,Smart Fresh Food Set 0646,19,2,Piece,3069.11,4237.62,52,Active
+647,Classic Groceries Set 0647,1,91,Piece,2813.35,4609.06,35,Discontinued
+648,Ultra Fresh Food Pro 0648,19,51,Kg,3137.32,4679.24,74,Active
+649,Eco Kitchen Pro 0649,6,61,Box,721.17,1013.59,41,Active
+650,Super Home Care Pro 0650,5,2,Box,386.58,428.58,15,Active
+651,Ultra Toys Classic 0651,14,59,Box,4471.1,6628.25,63,Discontinued
+652,Ultra Appliances Classic 0652,18,58,Piece,1942.03,2377.35,78,Discontinued
+653,Value Mobile Accessories Classic 0653,8,92,Pack,2523.59,3346.18,9,Active
+654,Super Fresh Food Bottle 0654,19,62,Box,3533.27,4106.51,98,Active
+655,Classic Pet Supplies Kit 0655,15,67,Kg,418.83,665.71,85,Active
+656,Eco Appliances Mini 0656,18,75,Piece,1583.12,1787.38,65,Discontinued
+657,Eco Home Decor Set 0657,17,61,Pack,2882.61,3696.47,26,Active
+658,Daily Packaged Food Pack 0658,20,96,Bottle,1541.23,2360.8,65,Active
+659,Advanced Fresh Food Pack 0659,19,7,Pack,3291.91,4149.33,67,Active
+660,Daily Home Care Box 0660,5,65,Liter,412.01,630.82,40,Active
+661,Advanced Clothing Box 0661,9,2,Bottle,3714.9,5320.12,62,Active
+662,Smart Kitchen Mini 0662,6,34,Piece,3919.16,4820.21,48,Active
+663,Super Home Care Pro 0663,5,77,Kg,4671.69,5534.94,35,Discontinued
+664,Premium Kitchen Set 0664,6,27,Piece,2901.45,4534.99,11,Active
+665,Value Pet Supplies Kit 0665,15,52,Kg,2396.87,3264.41,92,Discontinued
+666,Premium Automotive Set 0666,16,34,Kg,751.39,1186.18,53,Active
+667,Value Home Decor Plus 0667,17,88,Kg,4780.68,5514.76,83,Active
+668,Advanced Stationery Pro 0668,11,35,Kg,1357.43,1566.55,91,Active
+669,Smart Fresh Food Plus 0669,19,99,Liter,998.78,1284.01,6,Active
+670,Super Snacks Plus 0670,3,2,Box,2073.91,2880.44,97,Active
+671,Premium Clothing Classic 0671,9,25,Bottle,199.19,286.97,32,Active
+672,Advanced Personal Care Box 0672,4,12,Piece,4286.51,5021.43,94,Active
+673,Super Clothing Set 0673,9,38,Kg,2350.77,3796.26,93,Active
+674,Premium Clothing Pro 0674,9,21,Kg,3910.23,4897.59,47,Active
+675,Fresh Clothing Classic 0675,9,34,Kg,914.31,1040.64,27,Discontinued
+676,Advanced Personal Care Bottle 0676,4,19,Kg,2716.94,3633.06,96,Active
+677,Daily Personal Care Max 0677,4,5,Piece,392.41,554.96,68,Active
+678,Eco Groceries Pro 0678,1,5,Liter,3333.09,4154.83,5,Discontinued
+679,Classic Automotive Mini 0679,16,56,Box,2037.45,3056.73,5,Discontinued
+680,Eco Automotive Plus 0680,16,16,Bottle,2849.2,4599.39,43,Discontinued
+681,Eco Beverages Mini 0681,2,81,Pack,4985.17,7257.86,15,Discontinued
+682,Ultra Footwear Kit 0682,10,83,Pack,1039.51,1460.47,94,Discontinued
+683,Super Personal Care Kit 0683,4,81,Box,3453.55,4723.0,9,Active
+684,Ultra Groceries Bottle 0684,1,93,Liter,4982.03,6133.71,87,Active
+685,Premium Automotive Pack 0685,16,69,Pack,4825.82,7463.02,12,Active
+686,Value Beverages Max 0686,2,52,Bottle,617.39,953.19,73,Active
+687,Smart Fresh Food Max 0687,19,30,Bottle,4626.33,5182.8,7,Discontinued
+688,Premium Packaged Food Box 0688,20,6,Bottle,1236.13,1800.83,11,Active
+689,Classic Personal Care Bottle 0689,4,59,Piece,3067.79,4784.05,68,Active
+690,Ultra Snacks Plus 0690,3,26,Piece,2148.27,3321.95,92,Active
+691,Eco Stationery Bottle 0691,11,28,Piece,3828.21,5459.78,40,Active
+692,Super Toys Kit 0692,14,22,Liter,3490.59,4902.09,10,Active
+693,Premium Personal Care Max 0693,4,81,Piece,3073.83,4695.93,5,Active
+694,Daily Kitchen Pro 0694,6,12,Bottle,3542.5,5053.56,65,Active
+695,Ultra Electronics Kit 0695,7,19,Box,3209.93,4454.41,83,Active
+696,Classic Packaged Food Set 0696,20,24,Pack,3594.48,5163.93,58,Active
+697,Classic Appliances Classic 0697,18,31,Pack,983.76,1615.96,74,Active
+698,Premium Pet Supplies Kit 0698,15,99,Piece,3143.53,3817.69,24,Discontinued
+699,Premium Automotive Plus 0699,16,23,Pack,824.01,1324.57,31,Discontinued
+700,Super Clothing Pack 0700,9,43,Piece,3095.59,4920.58,99,Active
+701,Value Appliances Bottle 0701,18,23,Piece,815.49,910.08,35,Discontinued
+702,Eco Fresh Food Kit 0702,19,75,Piece,1650.08,1995.46,46,Active
+703,Ultra Personal Care Kit 0703,4,31,Piece,3696.61,5834.87,65,Discontinued
+704,Super Beverages Box 0704,2,56,Kg,750.36,1208.33,52,Active
+705,Daily Pet Supplies Kit 0705,15,93,Pack,994.95,1290.67,21,Active
+706,Super Fresh Food Max 0706,19,8,Kg,1424.6,1654.12,26,Active
+707,Advanced Mobile Accessories Box 0707,8,38,Liter,3030.07,4648.89,75,Active
+708,Fresh Snacks Classic 0708,3,53,Kg,4289.16,5872.15,64,Active
+709,Fresh Groceries Plus 0709,1,94,Kg,2157.71,3409.03,79,Active
+710,Ultra Fresh Food Pack 0710,19,20,Piece,4571.36,7286.92,65,Active
+711,Classic Toys Max 0711,14,68,Kg,1989.77,3074.88,35,Active
+712,Fresh Appliances Box 0712,18,97,Pack,91.74,137.84,42,Active
+713,Super Snacks Classic 0713,3,3,Bottle,2414.52,3060.79,79,Active
+714,Ultra Pet Supplies Box 0714,15,60,Pack,3866.02,6111.44,85,Discontinued
+715,Eco Groceries Mini 0715,1,81,Piece,381.37,606.91,42,Discontinued
+716,Fresh Clothing Bottle 0716,9,90,Liter,4732.09,6617.07,47,Active
+717,Ultra Home Decor Plus 0717,17,87,Kg,1839.03,2075.09,84,Active
+718,Classic Beauty Mini 0718,12,47,Bottle,901.08,1268.12,31,Active
+719,Advanced Stationery Kit 0719,11,31,Bottle,2711.98,3951.28,33,Active
+720,Premium Beauty Bottle 0720,12,35,Pack,2532.72,3375.13,49,Discontinued
+721,Value Automotive Mini 0721,16,65,Pack,2647.61,3091.06,62,Active
+722,Classic Snacks Pro 0722,3,25,Box,4462.76,6032.9,41,Active
+723,Super Personal Care Box 0723,4,22,Box,1401.44,2078.89,71,Active
+724,Smart Footwear Max 0724,10,54,Pack,4848.79,6777.59,58,Discontinued
+725,Fresh Groceries Mini 0725,1,38,Bottle,969.63,1078.35,47,Discontinued
+726,Super Fresh Food Classic 0726,19,44,Bottle,3289.13,5041.43,94,Discontinued
+727,Daily Pet Supplies Box 0727,15,39,Pack,2849.24,4541.85,34,Discontinued
+728,Eco Beauty Set 0728,12,37,Kg,3855.66,4341.57,26,Active
+729,Smart Appliances Box 0729,18,37,Box,935.93,1119.79,19,Active
+730,Smart Stationery Kit 0730,11,74,Liter,658.57,818.75,95,Active
+731,Smart Stationery Mini 0731,11,45,Pack,765.28,1030.55,20,Active
+732,Eco Sports Box 0732,13,64,Piece,3849.54,6241.2,99,Active
+733,Advanced Footwear Box 0733,10,61,Liter,4483.01,7322.02,98,Discontinued
+734,Premium Stationery Box 0734,11,89,Bottle,588.21,801.99,75,Active
+735,Super Footwear Plus 0735,10,4,Piece,2026.1,3165.75,46,Active
+736,Daily Packaged Food Kit 0736,20,83,Piece,999.89,1389.39,15,Discontinued
+737,Advanced Snacks Classic 0737,3,66,Liter,1990.29,2726.21,12,Active
+738,Ultra Sports Plus 0738,13,19,Piece,3588.34,4791.16,41,Active
+739,Classic Beauty Kit 0739,12,40,Bottle,4888.29,7727.73,61,Discontinued
+740,Ultra Pet Supplies Pro 0740,15,37,Box,844.04,1266.4,80,Active
+741,Value Home Care Plus 0741,5,27,Piece,1537.06,2526.33,80,Discontinued
+742,Ultra Snacks Box 0742,3,1,Liter,2065.02,3310.07,64,Active
+743,Super Electronics Pack 0743,7,24,Pack,4166.45,5246.41,79,Active
+744,Premium Automotive Box 0744,16,72,Pack,3707.08,4535.56,43,Discontinued
+745,Smart Personal Care Max 0745,4,84,Bottle,3339.59,4201.97,87,Active
+746,Classic Groceries Classic 0746,1,16,Bottle,3830.65,5252.5,51,Discontinued
+747,Super Fresh Food Bottle 0747,19,56,Pack,4345.68,6281.24,70,Active
+748,Super Clothing Box 0748,9,21,Pack,2920.82,3447.66,25,Active
+749,Eco Clothing Pack 0749,9,47,Pack,2114.98,3387.47,42,Active
+750,Classic Home Decor Classic 0750,17,25,Box,3839.22,4610.08,74,Active
+751,Eco Stationery Bottle 0751,11,88,Liter,4005.39,5003.94,79,Active
+752,Super Home Care Pro 0752,5,2,Pack,710.64,891.7,25,Active
+753,Value Electronics Classic 0753,7,20,Bottle,2531.81,3942.95,72,Active
+754,Smart Toys Pack 0754,14,59,Kg,4582.67,5334.74,49,Active
+755,Advanced Beauty Mini 0755,12,18,Pack,4090.68,6501.52,27,Active
+756,Smart Groceries Kit 0756,1,96,Pack,4078.43,4985.05,21,Active
+757,Classic Home Care Bottle 0757,5,11,Piece,2141.28,3254.02,66,Discontinued
+758,Value Beverages Classic 0758,2,26,Piece,565.85,869.25,65,Active
+759,Classic Clothing Bottle 0759,9,6,Liter,359.25,527.08,31,Active
+760,Daily Kitchen Classic 0760,6,86,Pack,1777.12,2043.56,50,Active
+761,Advanced Home Decor Bottle 0761,17,100,Piece,3650.91,4501.58,79,Active
+762,Smart Home Decor Mini 0762,17,28,Piece,3587.58,5848.99,97,Active
+763,Advanced Electronics Box 0763,7,65,Kg,4260.95,5799.55,91,Active
+764,Value Kitchen Kit 0764,6,46,Kg,4907.07,6542.35,19,Active
+765,Eco Personal Care Set 0765,4,60,Liter,578.27,679.32,97,Active
+766,Super Snacks Classic 0766,3,42,Bottle,2483.75,3257.76,44,Discontinued
+767,Ultra Mobile Accessories Kit 0767,8,71,Piece,2054.19,3372.42,65,Active
+768,Classic Kitchen Pro 0768,6,2,Kg,4993.65,6843.33,71,Active
+769,Classic Personal Care Box 0769,4,19,Piece,1992.21,2952.99,51,Active
+770,Classic Stationery Kit 0770,11,26,Kg,2986.96,4913.14,97,Discontinued
+771,Daily Clothing Pro 0771,9,98,Pack,3576.06,5078.2,65,Discontinued
+772,Classic Automotive Bottle 0772,16,66,Pack,1416.09,2155.86,67,Discontinued
+773,Premium Mobile Accessories Bottle 0773,8,81,Kg,4713.74,5262.17,91,Active
+774,Daily Kitchen Classic 0774,6,49,Liter,3034.78,3883.99,17,Active
+775,Daily Home Decor Max 0775,17,99,Kg,2476.17,3358.46,69,Active
+776,Premium Appliances Pack 0776,18,44,Kg,4053.12,5663.39,20,Discontinued
+777,Premium Pet Supplies Pack 0777,15,41,Box,4268.79,5734.72,76,Active
+778,Ultra Kitchen Max 0778,6,63,Piece,2170.49,2760.54,77,Discontinued
+779,Value Appliances Box 0779,18,88,Liter,2710.78,3682.32,12,Discontinued
+780,Eco Clothing Set 0780,9,64,Pack,2967.49,3880.85,12,Active
+781,Advanced Fresh Food Pack 0781,19,6,Bottle,667.14,868.3,48,Discontinued
+782,Eco Personal Care Pack 0782,4,55,Bottle,1745.36,2262.95,36,Active
+783,Classic Mobile Accessories Set 0783,8,83,Piece,1581.13,1813.11,48,Active
+784,Ultra Groceries Classic 0784,1,69,Liter,1650.8,2234.36,58,Active
+785,Eco Groceries Pro 0785,1,90,Liter,2364.41,2629.77,54,Active
+786,Fresh Fresh Food Plus 0786,19,13,Kg,4047.38,4674.85,69,Active
+787,Fresh Kitchen Max 0787,6,79,Bottle,1518.62,2480.19,14,Active
+788,Ultra Footwear Kit 0788,10,34,Liter,266.23,438.73,100,Active
+789,Advanced Fresh Food Mini 0789,19,13,Kg,2971.57,3715.5,59,Active
+790,Daily Beauty Pro 0790,12,10,Bottle,3268.14,4137.52,74,Active
+791,Super Electronics Mini 0791,7,54,Box,2029.44,2929.96,7,Active
+792,Super Fresh Food Set 0792,19,64,Bottle,1088.38,1773.15,73,Discontinued
+793,Eco Fresh Food Max 0793,19,94,Box,3144.99,4362.88,35,Active
+794,Classic Footwear Kit 0794,10,56,Kg,2068.99,3254.73,39,Active
+795,Fresh Kitchen Bottle 0795,6,33,Box,3443.67,4235.27,29,Active
+796,Ultra Mobile Accessories Pro 0796,8,40,Bottle,2336.87,3290.09,9,Active
+797,Daily Kitchen Mini 0797,6,35,Box,708.06,879.49,87,Active
+798,Eco Automotive Classic 0798,16,3,Pack,304.98,485.86,13,Discontinued
+799,Smart Beauty Kit 0799,12,86,Piece,3297.43,3790.95,78,Active
+800,Value Home Decor Set 0800,17,86,Kg,4150.04,6732.7,16,Active
+801,Advanced Packaged Food Pro 0801,20,16,Bottle,3872.76,4927.61,100,Active
+802,Daily Toys Max 0802,14,28,Kg,747.06,893.73,37,Active
+803,Eco Automotive Mini 0803,16,69,Kg,1892.28,3068.88,65,Active
+804,Daily Clothing Pack 0804,9,19,Bottle,1834.1,2739.45,82,Active
+805,Daily Beverages Mini 0805,2,89,Kg,4589.76,6744.1,44,Active
+806,Ultra Personal Care Pack 0806,4,69,Kg,4338.76,6819.25,37,Active
+807,Smart Snacks Max 0807,3,97,Bottle,1200.24,1459.15,45,Discontinued
+808,Super Beverages Max 0808,2,36,Bottle,4336.23,6733.12,57,Active
+809,Value Toys Bottle 0809,14,13,Pack,4127.27,6125.55,58,Active
+810,Smart Pet Supplies Max 0810,15,89,Bottle,165.93,187.28,22,Active
+811,Classic Sports Bottle 0811,13,26,Box,3152.63,4011.87,36,Active
+812,Super Packaged Food Max 0812,20,88,Bottle,2069.27,3345.35,22,Active
+813,Daily Kitchen Kit 0813,6,88,Piece,2977.31,3811.46,58,Active
+814,Advanced Kitchen Kit 0814,6,51,Piece,4385.66,7103.09,7,Active
+815,Smart Snacks Pack 0815,3,60,Kg,1015.38,1508.54,84,Discontinued
+816,Smart Packaged Food Classic 0816,20,34,Piece,771.78,1255.62,6,Discontinued
+817,Fresh Pet Supplies Kit 0817,15,87,Pack,2485.92,3041.44,41,Discontinued
+818,Fresh Sports Set 0818,13,17,Bottle,2173.6,2637.95,91,Active
+819,Daily Toys Set 0819,14,24,Box,2060.36,2431.78,84,Discontinued
+820,Classic Mobile Accessories Pack 0820,8,48,Kg,2927.03,4261.7,22,Active
+821,Ultra Sports Classic 0821,13,88,Pack,1084.72,1421.98,14,Active
+822,Super Appliances Plus 0822,18,8,Liter,289.0,465.89,90,Active
+823,Ultra Groceries Plus 0823,1,33,Box,2537.57,3322.99,76,Active
+824,Eco Fresh Food Max 0824,19,23,Box,1323.65,1822.75,16,Active
+825,Premium Home Decor Box 0825,17,56,Kg,734.72,855.41,40,Active
+826,Daily Toys Mini 0826,14,37,Pack,4516.88,5622.47,60,Active
+827,Smart Stationery Mini 0827,11,95,Bottle,4972.99,7559.05,86,Discontinued
+828,Premium Beverages Max 0828,2,25,Pack,768.65,942.69,25,Discontinued
+829,Premium Toys Max 0829,14,15,Pack,4976.15,8011.42,95,Discontinued
+830,Smart Pet Supplies Bottle 0830,15,64,Pack,589.08,881.19,16,Active
+831,Daily Footwear Classic 0831,10,24,Bottle,4179.72,6321.68,79,Active
+832,Ultra Fresh Food Bottle 0832,19,1,Box,2644.3,3738.86,68,Active
+833,Classic Stationery Pro 0833,11,4,Pack,1442.88,2365.94,80,Active
+834,Super Stationery Max 0834,11,20,Bottle,173.51,234.78,39,Active
+835,Eco Stationery Classic 0835,11,6,Box,3291.18,5341.56,32,Active
+836,Value Footwear Classic 0836,10,42,Kg,3996.79,6031.52,16,Discontinued
+837,Ultra Clothing Bottle 0837,9,23,Piece,1223.2,1864.14,31,Active
+838,Smart Sports Bottle 0838,13,100,Pack,2029.91,2955.43,67,Discontinued
+839,Classic Footwear Plus 0839,10,88,Liter,3029.46,3930.65,30,Discontinued
+840,Ultra Pet Supplies Bottle 0840,15,50,Kg,2397.91,3380.29,52,Active
+841,Eco Toys Max 0841,14,81,Bottle,2147.3,2409.79,33,Active
+842,Daily Automotive Max 0842,16,68,Kg,3158.91,4386.38,15,Discontinued
+843,Daily Footwear Kit 0843,10,20,Liter,4921.41,7265.84,59,Active
+844,Value Fresh Food Bottle 0844,19,7,Liter,2768.44,4442.01,59,Discontinued
+845,Daily Personal Care Plus 0845,4,60,Pack,3314.45,4682.2,79,Active
+846,Smart Home Decor Box 0846,17,3,Kg,596.26,872.85,10,Active
+847,Super Toys Max 0847,14,91,Liter,1509.31,2147.69,38,Active
+848,Advanced Kitchen Set 0848,6,28,Bottle,949.88,1435.14,18,Discontinued
+849,Smart Appliances Max 0849,18,3,Kg,59.06,68.76,93,Discontinued
+850,Advanced Packaged Food Plus 0850,20,93,Bottle,2449.01,3527.0,91,Discontinued
+851,Classic Footwear Pack 0851,10,12,Bottle,651.69,721.83,29,Active
+852,Ultra Electronics Mini 0852,7,62,Box,3253.66,4741.74,16,Active
+853,Smart Pet Supplies Box 0853,15,19,Bottle,2385.73,2652.93,94,Discontinued
+854,Fresh Automotive Kit 0854,16,61,Pack,127.55,171.84,77,Discontinued
+855,Ultra Beverages Pro 0855,2,43,Kg,69.14,100.03,99,Active
+856,Advanced Beverages Max 0856,2,63,Box,2016.41,2787.38,96,Active
+857,Classic Home Decor Set 0857,17,3,Bottle,2127.36,2709.66,58,Discontinued
+858,Super Personal Care Pro 0858,4,64,Piece,3124.8,4547.83,25,Active
+859,Fresh Electronics Classic 0859,7,61,Bottle,1738.92,2134.8,48,Discontinued
+860,Ultra Home Care Plus 0860,5,38,Kg,3623.29,4763.55,25,Active
+861,Smart Footwear Box 0861,10,89,Box,3753.79,5506.36,25,Discontinued
+862,Fresh Personal Care Kit 0862,4,54,Liter,4716.98,6469.57,11,Active
+863,Value Beauty Pack 0863,12,34,Piece,1804.51,2142.37,48,Discontinued
+864,Super Personal Care Set 0864,4,80,Pack,1156.65,1629.82,50,Active
+865,Value Appliances Classic 0865,18,35,Bottle,4484.7,7038.17,18,Active
+866,Classic Pet Supplies Classic 0866,15,59,Liter,4814.36,7296.98,18,Active
+867,Fresh Home Decor Plus 0867,17,14,Box,860.22,1002.1,98,Active
+868,Classic Pet Supplies Box 0868,15,98,Bottle,2544.31,3823.85,51,Active
+869,Ultra Home Care Pack 0869,5,16,Box,4247.52,5698.09,65,Active
+870,Ultra Footwear Plus 0870,10,65,Bottle,881.17,1098.21,90,Active
+871,Fresh Home Care Box 0871,5,97,Kg,3774.93,5028.01,57,Discontinued
+872,Premium Pet Supplies Max 0872,15,67,Box,3979.2,5168.88,6,Active
+873,Smart Snacks Pro 0873,3,44,Piece,1594.58,2615.22,55,Active
+874,Value Home Care Set 0874,5,74,Kg,317.31,459.27,56,Active
+875,Value Stationery Classic 0875,11,45,Box,69.27,86.86,94,Discontinued
+876,Advanced Pet Supplies Max 0876,15,83,Bottle,1049.51,1468.72,49,Discontinued
+877,Ultra Electronics Box 0877,7,39,Liter,448.88,626.45,74,Active
+878,Eco Electronics Box 0878,7,12,Piece,2573.01,3272.2,8,Active
+879,Value Mobile Accessories Bottle 0879,8,100,Bottle,1540.59,2052.85,12,Active
+880,Classic Clothing Max 0880,9,81,Pack,2552.27,2981.3,78,Active
+881,Advanced Pet Supplies Classic 0881,15,44,Bottle,4915.26,7584.07,85,Active
+882,Advanced Beauty Box 0882,12,39,Bottle,1444.14,2211.89,53,Active
+883,Eco Personal Care Max 0883,4,42,Piece,2596.77,3131.46,23,Discontinued
+884,Smart Toys Max 0884,14,11,Box,488.48,651.48,62,Active
+885,Value Beauty Pro 0885,12,87,Pack,2645.49,3765.94,79,Discontinued
+886,Ultra Toys Box 0886,14,57,Box,3454.42,5600.65,69,Active
+887,Value Automotive Mini 0887,16,92,Piece,2304.83,3762.44,93,Active
+888,Value Pet Supplies Plus 0888,15,61,Piece,192.06,227.83,82,Discontinued
+889,Value Personal Care Box 0889,4,16,Piece,1866.84,2350.86,52,Active
+890,Smart Beauty Box 0890,12,39,Liter,1491.09,1663.14,58,Active
+891,Super Footwear Pack 0891,10,37,Piece,1101.44,1707.8,75,Active
+892,Advanced Snacks Max 0892,3,6,Pack,2105.35,2979.45,53,Discontinued
+893,Super Packaged Food Max 0893,20,17,Bottle,3816.9,5258.24,62,Active
+894,Ultra Stationery Pro 0894,11,12,Box,4005.06,5869.32,55,Active
+895,Daily Appliances Bottle 0895,18,6,Box,4791.66,7616.46,95,Active
+896,Value Fresh Food Bottle 0896,19,81,Bottle,3986.91,5936.79,76,Active
+897,Advanced Electronics Mini 0897,7,80,Box,2722.92,4129.82,65,Active
+898,Premium Personal Care Set 0898,4,85,Box,4682.82,5614.04,36,Discontinued
+899,Premium Snacks Max 0899,3,69,Piece,3046.07,4023.82,48,Discontinued
+900,Ultra Kitchen Set 0900,6,54,Piece,149.56,207.94,19,Active
+901,Classic Appliances Box 0901,18,22,Pack,1448.2,1738.52,57,Active
+902,Premium Beverages Set 0902,2,79,Kg,4806.78,5767.18,17,Active
+903,Classic Home Care Pack 0903,5,53,Box,4468.26,5548.97,35,Active
+904,Classic Automotive Set 0904,16,66,Piece,3769.38,4944.59,45,Discontinued
+905,Fresh Appliances Pack 0905,18,53,Pack,355.33,396.51,75,Active
+906,Daily Mobile Accessories Classic 0906,8,98,Kg,2786.9,4269.16,62,Active
+907,Value Home Decor Box 0907,17,27,Box,3920.92,4620.03,73,Discontinued
+908,Advanced Appliances Set 0908,18,58,Bottle,237.71,367.73,26,Active
+909,Ultra Beverages Plus 0909,2,62,Bottle,1388.32,1718.72,32,Active
+910,Daily Beverages Bottle 0910,2,21,Kg,3703.74,5221.14,94,Active
+911,Ultra Home Care Kit 0911,5,93,Liter,2795.7,3504.97,69,Active
+912,Super Stationery Set 0912,11,82,Box,1328.96,2012.02,89,Active
+913,Premium Stationery Box 0913,11,27,Bottle,2315.2,3310.12,5,Discontinued
+914,Super Groceries Pro 0914,1,2,Liter,3373.35,4477.24,15,Active
+915,Super Appliances Bottle 0915,18,4,Pack,4466.08,6917.2,53,Active
+916,Premium Sports Bottle 0916,13,23,Kg,4200.55,6496.27,52,Active
+917,Daily Pet Supplies Plus 0917,15,2,Box,1130.96,1256.36,16,Active
+918,Premium Mobile Accessories Set 0918,8,30,Kg,4901.19,7998.81,95,Active
+919,Classic Groceries Set 0919,1,26,Liter,4921.79,7142.21,69,Discontinued
+920,Advanced Kitchen Classic 0920,6,71,Box,993.04,1495.86,13,Active
+921,Fresh Snacks Mini 0921,3,17,Bottle,1320.33,1866.22,40,Active
+922,Value Groceries Max 0922,1,89,Piece,3398.34,4886.65,59,Active
+923,Classic Stationery Mini 0923,11,56,Kg,4226.38,5594.8,68,Active
+924,Premium Home Decor Set 0924,17,98,Kg,246.02,368.21,73,Discontinued
+925,Advanced Stationery Pack 0925,11,1,Bottle,1977.54,2539.34,33,Discontinued
+926,Classic Snacks Bottle 0926,3,32,Piece,1008.48,1291.94,66,Discontinued
+927,Daily Groceries Kit 0927,1,76,Piece,3992.19,6444.53,65,Active
+928,Fresh Stationery Bottle 0928,11,7,Liter,4113.52,5700.6,84,Discontinued
+929,Premium Personal Care Pack 0929,4,81,Kg,2248.89,2628.18,45,Active
+930,Daily Home Care Classic 0930,5,8,Bottle,4598.01,6175.38,60,Active
+931,Ultra Personal Care Pro 0931,4,87,Piece,307.28,346.83,84,Discontinued
+932,Super Mobile Accessories Pro 0932,8,77,Kg,3943.75,5691.64,59,Active
+933,Super Stationery Mini 0933,11,84,Pack,4689.8,7178.26,80,Active
+934,Advanced Personal Care Kit 0934,4,14,Liter,91.07,135.91,21,Active
+935,Smart Beauty Kit 0935,12,54,Box,2422.55,3492.03,10,Active
+936,Eco Home Care Set 0936,5,40,Liter,2935.08,4056.92,74,Active
+937,Eco Home Care Pack 0937,5,61,Liter,1564.11,2015.5,80,Active
+938,Premium Beverages Pro 0938,2,31,Pack,2550.33,3976.85,30,Active
+939,Super Electronics Classic 0939,7,9,Bottle,1727.51,2534.82,47,Active
+940,Super Packaged Food Pack 0940,20,39,Kg,2110.92,2510.42,33,Active
+941,Fresh Mobile Accessories Max 0941,8,89,Bottle,1174.46,1694.93,47,Discontinued
+942,Eco Electronics Pack 0942,7,52,Piece,945.7,1555.14,50,Active
+943,Advanced Appliances Plus 0943,18,15,Piece,737.74,990.21,8,Active
+944,Smart Electronics Plus 0944,7,37,Liter,895.51,1421.14,36,Active
+945,Classic Electronics Pack 0945,7,3,Bottle,905.1,1125.93,22,Discontinued
+946,Fresh Personal Care Plus 0946,4,44,Pack,4682.49,5936.41,89,Active
+947,Classic Home Decor Bottle 0947,17,80,Box,4411.87,6984.49,21,Active
+948,Advanced Electronics Pro 0948,7,69,Bottle,1909.63,2493.67,36,Active
+949,Smart Packaged Food Plus 0949,20,76,Box,969.84,1352.45,11,Active
+950,Fresh Home Care Bottle 0950,5,66,Kg,4842.87,7686.65,89,Active
+951,Value Kitchen Plus 0951,6,66,Kg,1958.94,3105.57,71,Discontinued
+952,Super Kitchen Max 0952,6,42,Kg,3571.06,4960.24,39,Discontinued
+953,Fresh Fresh Food Max 0953,19,84,Box,211.92,258.7,55,Active
+954,Eco Footwear Set 0954,10,55,Liter,4446.88,6289.02,15,Active
+955,Advanced Snacks Pack 0955,3,38,Kg,2239.19,2896.09,70,Active
+956,Super Toys Plus 0956,14,58,Pack,2353.73,3118.51,53,Active
+957,Eco Kitchen Bottle 0957,6,57,Pack,1191.94,1734.21,69,Active
+958,Premium Clothing Mini 0958,9,30,Box,519.09,591.37,47,Active
+959,Daily Stationery Kit 0959,11,33,Bottle,1534.5,2376.27,82,Active
+960,Eco Appliances Pro 0960,18,34,Kg,72.41,91.58,79,Active
+961,Smart Automotive Pro 0961,16,84,Box,2577.86,3914.84,34,Active
+962,Super Automotive Max 0962,16,30,Pack,2593.65,3974.21,15,Active
+963,Fresh Electronics Max 0963,7,55,Kg,3857.55,5724.09,76,Active
+964,Premium Beauty Max 0964,12,18,Bottle,2900.22,3394.97,50,Active
+965,Value Mobile Accessories Set 0965,8,54,Pack,2145.83,3248.67,80,Active
+966,Eco Fresh Food Classic 0966,19,5,Bottle,4613.06,5464.31,82,Discontinued
+967,Ultra Sports Kit 0967,13,27,Kg,4745.0,5385.77,18,Active
+968,Smart Fresh Food Bottle 0968,19,58,Bottle,3205.85,4063.59,75,Active
+969,Fresh Beverages Bottle 0969,2,89,Kg,3028.72,3376.3,41,Active
+970,Premium Mobile Accessories Plus 0970,8,38,Liter,3308.06,3766.19,6,Active
+971,Smart Stationery Mini 0971,11,53,Kg,1973.79,3245.46,66,Active
+972,Ultra Sports Max 0972,13,27,Box,675.76,819.78,82,Active
+973,Daily Fresh Food Kit 0973,19,26,Piece,2527.3,3731.96,23,Discontinued
+974,Eco Snacks Classic 0974,3,52,Kg,3036.1,3751.9,63,Discontinued
+975,Super Fresh Food Plus 0975,19,6,Bottle,3694.33,4648.77,96,Active
+976,Ultra Sports Kit 0976,13,79,Box,4122.45,6461.59,84,Discontinued
+977,Advanced Pet Supplies Bottle 0977,15,50,Kg,4556.84,5472.28,94,Active
+978,Daily Mobile Accessories Bottle 0978,8,21,Bottle,1390.67,2010.14,97,Active
+979,Eco Automotive Bottle 0979,16,53,Piece,4962.18,6967.16,69,Active
+980,Premium Toys Max 0980,14,58,Piece,849.25,1031.04,14,Discontinued
+981,Ultra Sports Pack 0981,13,44,Piece,3737.41,5870.26,37,Active
+982,Super Home Care Bottle 0982,5,42,Piece,3361.37,4555.78,75,Active
+983,Smart Pet Supplies Box 0983,15,18,Piece,2369.82,2970.64,82,Active
+984,Smart Kitchen Bottle 0984,6,38,Bottle,647.03,975.59,6,Active
+985,Premium Home Care Mini 0985,5,57,Box,1809.69,2206.32,61,Active
+986,Classic Home Decor Pro 0986,17,83,Bottle,3322.82,4861.36,44,Discontinued
+987,Fresh Beverages Kit 0987,2,77,Pack,53.19,81.11,35,Active
+988,Eco Snacks Kit 0988,3,3,Bottle,2125.76,3494.98,90,Active
+989,Smart Mobile Accessories Box 0989,8,13,Piece,3990.71,6212.53,58,Active
+990,Fresh Stationery Mini 0990,11,42,Kg,2823.41,3400.09,59,Active
+991,Premium Mobile Accessories Pro 0991,8,28,Bottle,556.25,710.81,45,Active
+992,Daily Sports Classic 0992,13,28,Pack,2310.12,2625.01,10,Active
+993,Classic Electronics Mini 0993,7,53,Liter,1528.63,2184.99,26,Active
+994,Ultra Personal Care Box 0994,4,77,Pack,1642.04,2376.0,27,Active
+995,Advanced Automotive Max 0995,16,9,Kg,1695.47,2432.48,70,Active
+996,Premium Home Decor Classic 0996,17,76,Piece,3532.01,3911.03,44,Active
+997,Smart Toys Plus 0997,14,97,Kg,1240.42,1418.62,42,Active
+998,Advanced Home Care Max 0998,5,49,Bottle,1045.8,1172.18,47,Active
+999,Value Clothing Pro 0999,9,41,Bottle,3228.7,4902.04,41,Active
+1000,Value Mobile Accessories Pack 1000,8,94,Bottle,1676.41,2067.41,36,Active

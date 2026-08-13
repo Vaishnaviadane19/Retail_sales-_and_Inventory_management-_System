@@ -1,0 +1,21 @@
+category_id,category_name,department
+1,Groceries,Fresh
+2,Beverages,Home
+3,Snacks,Fresh
+4,Personal Care,Electronics
+5,Home Care,Fresh
+6,Kitchen,FMCG
+7,Electronics,FMCG
+8,Mobile Accessories,Fresh
+9,Clothing,Electronics
+10,Footwear,Electronics
+11,Stationery,FMCG
+12,Beauty,Electronics
+13,Sports,Home
+14,Toys,Lifestyle
+15,Pet Supplies,Home
+16,Automotive,FMCG
+17,Home Decor,Electronics
+18,Appliances,Fresh
+19,Fresh Food,Lifestyle
+20,Packaged Food,Fresh

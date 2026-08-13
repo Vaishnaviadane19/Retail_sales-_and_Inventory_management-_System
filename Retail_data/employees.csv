@@ -1,0 +1,301 @@
+employee_id,first_name,last_name,store_id,job_role,salary,joining_date,experience_years
+1,Riya,Jadhav,18,Supervisor,88561,2023-07-22,10
+2,Priya,Shah,23,Supervisor,54277,2018-11-20,24
+3,Rahul,Sharma,21,Inventory Executive,45539,2020-04-30,3
+4,Amit,Shah,30,Inventory Executive,61401,2022-01-14,20
+5,Amit,Patil,12,Sales Associate,50960,2019-06-10,4
+6,Vivaan,More,27,Cashier,71653,2018-12-03,9
+7,Sahil,Deshmukh,1,Store Manager,25997,2022-05-07,3
+8,Sahil,Chavan,10,Cashier,34328,2024-08-17,26
+9,Aditi,Joshi,30,Cashier,48103,2025-12-09,15
+10,Akash,Kulkarni,30,Sales Associate,38994,2018-10-11,20
+11,Aditi,Kadam,16,Store Manager,78134,2019-05-17,22
+12,Ananya,Deshmukh,8,Sales Associate,83141,2021-02-07,26
+13,Meera,Chavan,15,Sales Associate,65777,2022-11-06,27
+14,Aditi,More,1,Store Manager,26648,2018-07-07,24
+15,Amit,Mehta,21,Cashier,39829,2021-04-21,10
+16,Aditi,Verma,16,Cashier,73424,2025-12-24,18
+17,Ananya,Kadam,18,Inventory Executive,66084,2018-10-09,24
+18,Kavya,Singh,17,Store Manager,79910,2023-05-05,17
+19,Sneha,Sharma,23,Sales Associate,32576,2022-02-09,19
+20,Meera,Jadhav,16,Supervisor,41720,2020-06-09,15
+21,Neha,Chavan,8,Supervisor,33360,2023-07-05,29
+22,Akash,Verma,28,Store Manager,87428,2020-05-12,7
+23,Arjun,Jadhav,6,Sales Associate,40015,2024-10-02,11
+24,Sahil,Singh,2,Inventory Executive,25903,2021-04-02,15
+25,Amit,Gupta,4,Cashier,72961,2023-11-22,7
+26,Sneha,Singh,15,Cashier,55135,2023-04-16,24
+27,Isha,Kulkarni,1,Inventory Executive,26179,2020-06-24,13
+28,Sneha,Joshi,28,Cashier,51359,2018-02-21,1
+29,Pooja,Joshi,23,Sales Associate,35620,2024-03-01,28
+30,Rahul,Patil,28,Sales Associate,76605,2025-09-16,21
+31,Riya,Jadhav,4,Supervisor,79328,2020-05-20,28
+32,Kavya,Joshi,28,Supervisor,35815,2023-05-24,18
+33,Sahil,Mehta,15,Sales Associate,52961,2020-12-06,23
+34,Amit,Verma,7,Sales Associate,80737,2018-02-15,30
+35,Akash,Shah,25,Cashier,67195,2024-07-29,27
+36,Neha,Verma,6,Store Manager,83991,2022-07-06,13
+37,Sneha,Sharma,29,Cashier,60591,2021-12-14,8
+38,Arjun,Jadhav,7,Cashier,67823,2020-12-19,7
+39,Priya,Singh,26,Cashier,62898,2024-04-22,3
+40,Arjun,Singh,22,Cashier,89320,2022-11-09,12
+41,Arjun,Jadhav,9,Sales Associate,32756,2018-04-30,28
+42,Sneha,Shah,8,Inventory Executive,61525,2025-08-26,3
+43,Isha,Mehta,23,Store Manager,45114,2024-04-09,23
+44,Karan,Mehta,13,Cashier,66020,2023-12-07,4
+45,Aditya,Shah,14,Cashier,62970,2021-12-03,30
+46,Ananya,Shah,27,Supervisor,77854,2025-01-05,23
+47,Ananya,Verma,30,Cashier,35939,2018-10-28,20
+48,Karan,More,19,Sales Associate,85384,2019-03-04,7
+49,Neha,Deshmukh,30,Inventory Executive,47049,2024-06-18,16
+50,Rohan,More,13,Inventory Executive,53027,2023-10-30,16
+51,Isha,More,12,Supervisor,38736,2022-01-18,26
+52,Riya,Joshi,3,Sales Associate,79620,2021-06-18,3
+53,Isha,Kulkarni,20,Store Manager,63327,2021-11-18,8
+54,Riya,Sharma,18,Supervisor,77392,2021-05-04,6
+55,Neha,Mehta,16,Sales Associate,37582,2020-04-01,20
+56,Aditi,Sharma,22,Inventory Executive,80674,2022-07-22,4
+57,Ananya,Kadam,1,Store Manager,31158,2018-11-04,3
+58,Karan,Verma,4,Cashier,45181,2023-11-24,1
+59,Akash,Kulkarni,6,Sales Associate,52046,2020-10-25,16
+60,Aditi,Jadhav,25,Store Manager,42140,2024-07-24,20
+61,Aarav,Patil,1,Supervisor,87309,2022-06-01,4
+62,Sneha,Mehta,27,Cashier,79101,2023-03-01,23
+63,Aditi,Sharma,10,Supervisor,62400,2019-01-02,11
+64,Isha,Deshmukh,17,Store Manager,49996,2023-02-04,20
+65,Meera,Joshi,15,Sales Associate,50369,2023-01-26,6
+66,Vivaan,Verma,22,Inventory Executive,32744,2018-07-04,26
+67,Rohan,Mehta,7,Inventory Executive,36875,2022-11-06,10
+68,Karan,Gupta,6,Store Manager,48844,2023-09-16,26
+69,Sneha,Verma,19,Inventory Executive,89285,2019-10-11,29
+70,Sahil,Chavan,12,Supervisor,89499,2023-04-05,4
+71,Ananya,Pawar,30,Inventory Executive,65505,2020-03-11,6
+72,Isha,More,1,Store Manager,32578,2025-08-22,11
+73,Akash,Gupta,20,Store Manager,79626,2023-03-26,22
+74,Isha,Deshmukh,21,Sales Associate,72851,2022-08-22,1
+75,Meera,Joshi,17,Cashier,51627,2023-09-14,18
+76,Riya,Kadam,21,Supervisor,52531,2018-09-15,2
+77,Kavya,Pawar,22,Supervisor,56082,2020-04-01,12
+78,Kavya,Joshi,16,Supervisor,44224,2020-05-20,23
+79,Amit,Kadam,14,Cashier,42795,2023-07-26,2
+80,Rohan,Joshi,7,Sales Associate,57112,2022-06-09,27
+81,Isha,Gupta,14,Cashier,63962,2022-06-01,26
+82,Sahil,Shah,11,Supervisor,54127,2025-05-10,24
+83,Sneha,Joshi,20,Cashier,78691,2024-07-17,21
+84,Sahil,More,24,Store Manager,47863,2021-12-19,27
+85,Karan,Kulkarni,28,Inventory Executive,84449,2020-11-01,28
+86,Priya,Gupta,2,Sales Associate,41592,2018-04-07,25
+87,Ananya,Deshmukh,15,Inventory Executive,36118,2024-09-25,21
+88,Aarav,Singh,24,Cashier,69513,2023-11-18,20
+89,Sneha,Pawar,29,Sales Associate,67053,2024-12-29,9
+90,Priya,Chavan,1,Sales Associate,53896,2021-12-02,9
+91,Riya,Kadam,2,Inventory Executive,59404,2018-01-30,12
+92,Karan,Singh,7,Sales Associate,72801,2023-12-26,12
+93,Sneha,Verma,7,Sales Associate,72291,2024-10-22,4
+94,Karan,Joshi,20,Inventory Executive,44853,2023-11-20,2
+95,Sahil,Mehta,25,Store Manager,56111,2020-06-25,15
+96,Amit,Sharma,26,Cashier,30725,2021-12-11,1
+97,Sneha,Deshmukh,6,Cashier,79947,2018-05-01,11
+98,Arjun,Sharma,26,Sales Associate,51713,2022-01-18,17
+99,Karan,Kadam,18,Inventory Executive,66395,2024-07-09,14
+100,Amit,Deshmukh,29,Cashier,85589,2022-06-05,15
+101,Sahil,Gupta,14,Cashier,70328,2022-06-03,28
+102,Neha,Shah,2,Sales Associate,39313,2019-07-14,29
+103,Isha,Deshmukh,27,Supervisor,65588,2023-04-28,9
+104,Arjun,Pawar,20,Sales Associate,76285,2018-08-08,23
+105,Meera,Kulkarni,27,Store Manager,28497,2018-12-30,1
+106,Rohan,Gupta,16,Inventory Executive,27943,2023-06-02,26
+107,Riya,Patil,22,Supervisor,46489,2019-04-16,13
+108,Akash,Singh,9,Supervisor,82747,2023-03-06,16
+109,Meera,Gupta,16,Sales Associate,58971,2020-03-15,8
+110,Aarav,Joshi,3,Cashier,41489,2020-05-30,29
+111,Priya,More,28,Cashier,42667,2025-12-01,16
+112,Kavya,Verma,7,Cashier,26502,2021-11-09,22
+113,Rohan,Joshi,2,Sales Associate,74841,2023-03-30,1
+114,Sneha,Kadam,17,Inventory Executive,46896,2022-11-08,25
+115,Isha,Sharma,16,Store Manager,66714,2025-11-05,18
+116,Arjun,Jadhav,20,Sales Associate,40673,2022-06-23,30
+117,Arjun,Kadam,7,Supervisor,32195,2019-06-06,7
+118,Isha,More,9,Cashier,64205,2025-03-25,19
+119,Kavya,Kulkarni,22,Store Manager,70867,2020-04-28,30
+120,Karan,More,14,Supervisor,54222,2018-02-06,11
+121,Kavya,Mehta,1,Inventory Executive,62930,2018-09-28,25
+122,Vivaan,Gupta,26,Inventory Executive,80379,2025-03-11,12
+123,Arjun,Chavan,1,Inventory Executive,42519,2018-06-17,16
+124,Vivaan,More,17,Sales Associate,74895,2024-01-13,22
+125,Akash,More,17,Cashier,58573,2020-03-14,26
+126,Aarav,Deshmukh,9,Supervisor,80143,2021-12-09,15
+127,Amit,Joshi,30,Cashier,68249,2021-03-12,23
+128,Aarav,Kadam,10,Cashier,65644,2019-06-14,16
+129,Rohan,Singh,2,Supervisor,25648,2020-02-14,4
+130,Pooja,Singh,28,Supervisor,41047,2025-06-09,26
+131,Sneha,Mehta,9,Sales Associate,73454,2018-12-05,14
+132,Isha,Shah,17,Cashier,73897,2024-12-31,17
+133,Sahil,Kulkarni,9,Store Manager,61098,2024-04-20,22
+134,Meera,Chavan,11,Supervisor,39130,2018-04-09,7
+135,Rohan,Gupta,2,Inventory Executive,66047,2022-03-03,14
+136,Aarav,Kadam,23,Cashier,35126,2022-09-30,20
+137,Aditi,Mehta,2,Store Manager,73707,2022-01-21,6
+138,Amit,Kadam,30,Store Manager,83912,2019-06-18,20
+139,Aditi,Gupta,20,Inventory Executive,49975,2020-03-13,8
+140,Aarav,Verma,27,Sales Associate,84654,2020-10-04,12
+141,Sneha,Pawar,9,Store Manager,89125,2020-09-29,1
+142,Pooja,Verma,21,Supervisor,32689,2021-12-17,9
+143,Vivaan,Mehta,6,Inventory Executive,38662,2019-11-01,1
+144,Arjun,Jadhav,28,Supervisor,48414,2020-05-30,3
+145,Riya,Chavan,11,Store Manager,26441,2021-04-11,5
+146,Amit,Patil,22,Supervisor,34177,2025-11-06,2
+147,Sneha,Chavan,17,Sales Associate,77936,2018-08-16,10
+148,Kavya,Kadam,4,Store Manager,62133,2020-08-30,30
+149,Vivaan,Chavan,12,Cashier,59779,2021-03-25,23
+150,Pooja,Deshmukh,30,Supervisor,48521,2022-12-22,25
+151,Isha,Verma,15,Sales Associate,63463,2023-11-23,24
+152,Rahul,Kulkarni,27,Cashier,66817,2025-08-16,11
+153,Karan,Singh,27,Store Manager,49559,2018-12-13,18
+154,Rohan,More,5,Sales Associate,75114,2023-10-12,28
+155,Rahul,Joshi,30,Cashier,80833,2019-06-23,19
+156,Ananya,Kadam,4,Supervisor,47498,2020-01-27,28
+157,Ananya,Pawar,21,Inventory Executive,69928,2022-09-12,25
+158,Kavya,Mehta,17,Store Manager,47055,2021-10-18,19
+159,Vivaan,Deshmukh,2,Supervisor,33122,2024-06-13,14
+160,Aditi,Pawar,28,Cashier,42157,2023-08-18,15
+161,Sneha,Patil,22,Cashier,25976,2025-12-12,25
+162,Akash,Singh,18,Cashier,63351,2019-04-17,29
+163,Priya,Shah,1,Supervisor,62493,2019-07-12,21
+164,Sahil,Kulkarni,14,Cashier,27691,2020-08-30,30
+165,Priya,Sharma,15,Inventory Executive,64037,2022-01-19,12
+166,Ananya,Verma,23,Sales Associate,49134,2021-09-24,17
+167,Kavya,Patil,28,Store Manager,58278,2025-12-25,5
+168,Rahul,More,15,Cashier,44662,2023-01-06,25
+169,Pooja,Gupta,16,Inventory Executive,42793,2022-03-05,19
+170,Rohan,Pawar,10,Store Manager,33270,2020-06-07,17
+171,Pooja,Jadhav,28,Cashier,73277,2024-07-31,26
+172,Karan,More,20,Inventory Executive,65350,2018-06-07,1
+173,Isha,Sharma,23,Cashier,82289,2021-09-17,29
+174,Ananya,Verma,10,Supervisor,79534,2021-06-25,19
+175,Neha,More,29,Cashier,85425,2019-03-09,14
+176,Neha,Jadhav,7,Supervisor,47342,2022-09-24,22
+177,Isha,Patil,5,Cashier,48856,2024-07-28,8
+178,Priya,Chavan,1,Sales Associate,75890,2023-01-19,14
+179,Pooja,Kulkarni,20,Store Manager,49615,2021-05-18,4
+180,Rahul,Chavan,25,Sales Associate,57166,2019-08-28,22
+181,Isha,Joshi,12,Sales Associate,77774,2018-09-15,10
+182,Ananya,Patil,23,Sales Associate,43107,2019-02-27,16
+183,Vivaan,Sharma,11,Cashier,87939,2022-02-02,11
+184,Riya,Deshmukh,26,Cashier,48146,2021-12-27,20
+185,Priya,Chavan,27,Cashier,85531,2022-11-18,26
+186,Rohan,Patil,14,Supervisor,87672,2025-06-10,7
+187,Amit,Pawar,26,Inventory Executive,70832,2022-08-26,14
+188,Kavya,Sharma,18,Supervisor,48338,2018-02-01,10
+189,Meera,Patil,1,Supervisor,52353,2018-07-28,10
+190,Amit,Patil,16,Store Manager,49284,2021-09-12,22
+191,Isha,Singh,11,Sales Associate,31126,2025-01-07,23
+192,Meera,More,19,Sales Associate,39618,2022-05-21,18
+193,Sneha,Chavan,2,Supervisor,69672,2020-09-20,28
+194,Aditya,Gupta,22,Inventory Executive,27362,2023-11-15,19
+195,Kavya,Singh,18,Cashier,67351,2025-08-14,1
+196,Aditya,Sharma,12,Cashier,76777,2024-03-10,7
+197,Aditi,Patil,3,Store Manager,49210,2020-04-18,6
+198,Vivaan,Jadhav,13,Cashier,28177,2018-05-16,20
+199,Amit,Gupta,22,Sales Associate,71374,2020-06-08,19
+200,Neha,Deshmukh,16,Supervisor,27789,2020-01-28,30
+201,Aarav,Gupta,22,Sales Associate,60608,2024-04-14,21
+202,Pooja,Singh,6,Store Manager,61673,2023-12-21,20
+203,Amit,Singh,10,Cashier,87429,2023-01-17,17
+204,Arjun,Mehta,25,Inventory Executive,75654,2023-01-29,14
+205,Sneha,Deshmukh,24,Cashier,82716,2019-07-08,24
+206,Aarav,Singh,8,Cashier,58587,2025-11-04,3
+207,Rohan,Kulkarni,6,Inventory Executive,53505,2021-04-11,16
+208,Sahil,Jadhav,24,Inventory Executive,45116,2021-01-30,28
+209,Aarav,Kulkarni,15,Supervisor,37722,2025-09-03,25
+210,Rohan,Mehta,16,Supervisor,78767,2022-11-14,14
+211,Karan,More,20,Cashier,58966,2019-01-16,22
+212,Riya,More,15,Cashier,42866,2024-11-01,19
+213,Rohan,Kulkarni,13,Supervisor,54220,2025-06-11,3
+214,Akash,Chavan,9,Inventory Executive,78441,2024-11-02,7
+215,Meera,Verma,23,Cashier,41339,2019-01-12,26
+216,Priya,Pawar,26,Inventory Executive,51435,2021-06-27,21
+217,Rahul,Deshmukh,20,Cashier,25670,2019-09-18,21
+218,Sneha,Mehta,26,Supervisor,74742,2018-02-15,28
+219,Riya,Verma,26,Inventory Executive,42581,2024-08-10,13
+220,Sneha,Joshi,22,Supervisor,29186,2019-05-14,22
+221,Riya,Jadhav,27,Sales Associate,62784,2019-08-21,8
+222,Rahul,Kulkarni,13,Supervisor,57154,2019-07-17,6
+223,Vivaan,Deshmukh,15,Sales Associate,40099,2023-06-14,23
+224,Riya,Mehta,9,Store Manager,89307,2022-05-04,22
+225,Aditya,Deshmukh,17,Inventory Executive,57239,2021-05-17,23
+226,Kavya,Pawar,16,Supervisor,41030,2018-07-30,30
+227,Sahil,Mehta,11,Cashier,63280,2022-04-27,22
+228,Priya,Gupta,25,Inventory Executive,68423,2022-06-24,21
+229,Ananya,Kadam,26,Inventory Executive,57926,2022-04-28,18
+230,Aarav,Sharma,29,Cashier,47106,2018-10-02,28
+231,Rahul,Chavan,13,Inventory Executive,67707,2022-10-05,9
+232,Sahil,Verma,9,Sales Associate,88446,2022-08-24,30
+233,Karan,Jadhav,15,Store Manager,49093,2022-08-11,4
+234,Sahil,Joshi,12,Sales Associate,82855,2020-10-26,26
+235,Sahil,Jadhav,2,Store Manager,44125,2019-09-11,3
+236,Kavya,Joshi,15,Cashier,54878,2019-02-13,28
+237,Ananya,Jadhav,2,Sales Associate,46351,2018-12-06,21
+238,Meera,Patil,19,Supervisor,47780,2025-07-10,22
+239,Aarav,Mehta,11,Inventory Executive,49514,2025-01-13,4
+240,Karan,Deshmukh,11,Supervisor,45939,2018-07-23,18
+241,Aditya,Gupta,9,Sales Associate,84797,2020-01-31,27
+242,Rohan,Shah,19,Supervisor,81887,2023-05-03,29
+243,Neha,Joshi,23,Sales Associate,37200,2023-06-30,22
+244,Meera,Shah,23,Store Manager,76079,2021-02-17,5
+245,Amit,Deshmukh,18,Store Manager,25102,2022-07-06,2
+246,Kavya,Verma,3,Inventory Executive,27832,2018-06-06,12
+247,Rahul,Jadhav,20,Store Manager,59651,2020-12-30,12
+248,Pooja,Chavan,27,Cashier,63035,2022-07-23,12
+249,Aditi,Verma,1,Cashier,80525,2019-06-28,16
+250,Aarav,Shah,6,Cashier,65397,2024-12-16,14
+251,Arjun,Patil,26,Cashier,39127,2021-07-20,29
+252,Kavya,Kadam,7,Store Manager,45454,2018-01-26,21
+253,Isha,More,24,Cashier,33093,2020-06-23,2
+254,Neha,Patil,1,Supervisor,74228,2019-09-20,29
+255,Rahul,Patil,13,Supervisor,63513,2023-02-10,10
+256,Priya,Mehta,30,Sales Associate,78943,2023-02-27,4
+257,Akash,More,8,Sales Associate,27865,2021-03-06,8
+258,Aditya,Verma,5,Inventory Executive,43481,2020-10-16,26
+259,Aditya,Jadhav,14,Inventory Executive,51950,2021-12-10,13
+260,Vivaan,Jadhav,8,Sales Associate,51326,2018-12-21,29
+261,Neha,Pawar,11,Supervisor,26452,2022-09-11,25
+262,Rahul,Kulkarni,15,Cashier,46742,2021-10-17,5
+263,Neha,More,5,Store Manager,69200,2020-09-18,13
+264,Isha,Shah,2,Sales Associate,54798,2021-07-10,4
+265,Aarav,Sharma,29,Cashier,84206,2025-09-07,30
+266,Neha,Singh,16,Store Manager,52935,2024-06-29,1
+267,Priya,More,3,Store Manager,88666,2019-12-30,3
+268,Kavya,Patil,28,Inventory Executive,54729,2025-09-19,20
+269,Amit,Mehta,6,Sales Associate,48919,2020-02-08,19
+270,Karan,Mehta,23,Sales Associate,26094,2025-01-23,28
+271,Ananya,Kulkarni,17,Cashier,73108,2024-07-14,23
+272,Priya,Patil,28,Inventory Executive,46682,2023-04-22,27
+273,Vivaan,Chavan,15,Supervisor,44451,2020-02-11,5
+274,Arjun,Shah,17,Sales Associate,27101,2019-08-29,9
+275,Rohan,Joshi,22,Cashier,52018,2023-12-05,26
+276,Priya,Gupta,30,Cashier,73445,2019-03-29,19
+277,Aarav,Jadhav,24,Store Manager,44961,2018-10-09,28
+278,Aditya,Pawar,23,Cashier,60676,2023-08-29,2
+279,Priya,Patil,2,Supervisor,39506,2020-02-19,10
+280,Sneha,Mehta,12,Sales Associate,39697,2022-09-03,7
+281,Karan,Sharma,11,Inventory Executive,71443,2022-02-17,23
+282,Akash,Deshmukh,15,Store Manager,25189,2024-06-24,27
+283,Riya,Chavan,10,Store Manager,51582,2020-12-15,8
+284,Pooja,Chavan,15,Store Manager,66929,2025-04-03,5
+285,Arjun,Mehta,15,Store Manager,79293,2021-01-09,15
+286,Vivaan,Patil,27,Sales Associate,47348,2025-11-22,23
+287,Aditi,Jadhav,18,Sales Associate,81531,2020-05-19,30
+288,Meera,Shah,16,Store Manager,54430,2025-03-14,27
+289,Riya,Pawar,13,Supervisor,32106,2023-02-03,13
+290,Aditi,More,12,Store Manager,48239,2024-10-11,4
+291,Isha,Shah,8,Supervisor,40661,2018-05-06,25
+292,Aditya,Sharma,22,Cashier,72258,2022-01-27,29
+293,Meera,Patil,25,Inventory Executive,64752,2024-02-24,7
+294,Karan,Shah,21,Store Manager,56989,2024-08-08,7
+295,Sneha,Kulkarni,21,Inventory Executive,26830,2023-10-28,20
+296,Sahil,Shah,10,Store Manager,50277,2021-12-06,23
+297,Akash,Chavan,28,Cashier,79266,2019-09-04,24
+298,Priya,Verma,7,Cashier,55610,2018-03-29,22
+299,Isha,Kadam,13,Cashier,25439,2024-06-19,9
+300,Sneha,Jadhav,28,Store Manager,55734,2024-01-13,29

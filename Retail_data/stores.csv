@@ -1,0 +1,31 @@
+store_id,store_name,city,state,store_type,opening_date,status
+1,Store 001,Delhi,Delhi,Mall,2018-04-13,Active
+2,Store 002,Nagpur,Maharashtra,High Street,2019-07-26,Active
+3,Store 003,Delhi,Delhi,Mall,2024-08-15,Inactive
+4,Store 004,Pune,Maharashtra,Mall,2019-01-19,Active
+5,Store 005,Nagpur,Maharashtra,Mall,2024-04-17,Active
+6,Store 006,Jaipur,Rajasthan,Commercial,2020-06-21,Inactive
+7,Store 007,Surat,Gujarat,Residential,2018-01-27,Active
+8,Store 008,Jaipur,Rajasthan,Commercial,2021-10-25,Active
+9,Store 009,Nashik,Maharashtra,High Street,2021-10-10,Active
+10,Store 010,Mumbai,Maharashtra,Commercial,2019-02-01,Active
+11,Store 011,Bengaluru,Karnataka,Residential,2018-06-27,Inactive
+12,Store 012,Ahmedabad,Gujarat,Mall,2022-03-31,Active
+13,Store 013,Ahmedabad,Gujarat,Residential,2024-12-08,Active
+14,Store 014,Surat,Gujarat,High Street,2018-10-12,Active
+15,Store 015,Delhi,Delhi,High Street,2021-03-31,Active
+16,Store 016,Nagpur,Maharashtra,Mall,2022-04-06,Active
+17,Store 017,Chennai,Tamil Nadu,Residential,2019-10-29,Active
+18,Store 018,Bengaluru,Karnataka,High Street,2020-12-29,Active
+19,Store 019,Surat,Gujarat,High Street,2023-12-28,Active
+20,Store 020,Nashik,Maharashtra,Commercial,2022-04-04,Active
+21,Store 021,Delhi,Delhi,High Street,2021-08-21,Active
+22,Store 022,Nagpur,Maharashtra,Mall,2021-07-16,Inactive
+23,Store 023,Aurangabad,Maharashtra,Mall,2020-05-14,Active
+24,Store 024,Nagpur,Maharashtra,Commercial,2022-06-09,Inactive
+25,Store 025,Nashik,Maharashtra,Residential,2019-07-26,Active
+26,Store 026,Jaipur,Rajasthan,Residential,2024-07-22,Inactive
+27,Store 027,Surat,Gujarat,Commercial,2022-01-22,Active
+28,Store 028,Nashik,Maharashtra,Commercial,2019-01-08,Active
+29,Store 029,Mumbai,Maharashtra,High Street,2019-10-18,Inactive
+30,Store 030,Surat,Gujarat,Mall,2022-04-26,Inactive

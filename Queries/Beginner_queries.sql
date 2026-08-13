@@ -1,0 +1,183 @@
+USE retail_db;
+-- 01. Display all stores.
+select* from stores;
+-- Q02. Display the store name, city, state, and store type of every store.
+select store_name,city,state,store_type 
+from stores;
+-- Q03. Display all products whose selling price is greater than 1000.
+select *from products
+where selling_price>1000;
+-- Q04. Display all products whose cost price is below 500.
+select*from products
+where cost_price<500;
+-- Q05. Display all customers from Maharashtra.
+select*from customers
+where state='Maharashtra';
+-- Q06. Display all employees working as Sales Associates.
+select*from employees
+where job_role='Sales Associate';
+-- Q07. Display all products that are currently Active.
+select*from products
+where status='Active';
+-- Q08. Display all suppliers from Maharashtra.
+select*from suppliers
+where state='Maharashtra';
+-- Q09. Display all sales transactions completed using UPI.
+select*from sales
+where payment_method='UPI';
+-- Q10. Display all sales transactions whose total amount is greater than 5000.
+select * from sales
+where total_amount>5000;
+-- Q11. Display products in alphabetical order by product name.
+select product_name from products
+order by product_name asc;
+-- Q12. Display the 10 most expensive products based on selling price.
+select  product_name,selling_price
+from products
+order by selling_price desc
+limit 10;
+-- Q13. Display the 10 cheapest products based on cost price.
+select product_name,cost_price
+from products
+order by cost_price asc
+limit 10;
+-- Q14. Display customers registered after January 1, 2025.
+select  concat(first_name,' ',last_name) as full_name, registration_date
+from customers
+where registration_date> '2025-01-01';
+-- Q15. Display all sales made during the year 2025.
+select*from sales
+where sale_date between '2025-01-01' and '2025-12-31';
+
+-- Q16. Display all products belonging to a particular category.
+select p.product_name
+from products p
+left join categories c
+on p.category_id=c.category_id
+where c.category_id is not null;
+
+-- Q17. Display all products supplied by a particular supplier.
+select p.product_id,p.product_name,s.supplier_name
+from products p
+left join suppliers s
+on p.supplier_id=s.supplier_id
+where s.supplier_id is not null;
+
+-- Q18. Display all stores that are currently Active.
+select *from stores
+where status='Active';
+-- Q19. Display all customers belonging to the Gold customer segment.
+select customer_id,customer_segment 
+from customers
+where customer_segment='Gold';
+-- Q20. Display all employees whose salary is greater than 50000.
+select *
+from employees
+where salary>50000;
+-- Q21. Display the total number of stores.
+select count(store_id) total_num_store
+from stores;
+-- Q22. Display the total number of products.
+select count(product_id) from products;
+
+-- Q23. Display the total number of customers.
+select count(customer_id)  total_cust
+from customers;
+-- Q24. Display the total number of suppliers.
+select count(supplier_id) total_supplier
+from suppliers;
+-- Q25. Display the total number of employees.
+select count(employee_id) total_emp
+from employees;
+
+-- Q26. Find the highest selling price among all products.
+select max(selling_price) high_selling_price
+from products;
+-- Q27. Find the lowest selling price among all products.
+select min(selling_price) lowest_selling_price
+from products;
+-- Q28. Find the average selling price of all products.
+select avg(selling_price) as avg_price
+from products;
+-- Q29. Find the total sales revenue.
+select sum(quantity*unit_price) as total_revenue
+from sale_items;
+-- Q30. Find the average sales transaction amount.
+select avg(total_amount) transaction_amount
+from sales;
+-- Q31. Find the total quantity of products sold.
+select sum(quantity) total_product_sold
+from sale_items;
+-- Q32. Find the total number of completed sales transactions.
+select count(sale_id) total_transaction
+from sales
+where sale_status='completed';
+
+-- Q33. Find the total discount given to customers.
+select sum(discount_amount) total_discount
+from sales;
+-- Q34. Find the total tax collected from sales.
+select sum(tax_amount) as tax
+from sales;
+-- Q35. Display the number of products available in each category.
+select category_id, count(product_id) products_available_category
+from products
+group by category_id;
+-- Q36. Display the number of customers in each state.
+select state,count(*)from customers
+group by state;
+-- Q37. Display the number of stores in each city.
+select city,count(*) from stores
+group by city;
+-- Q38. Display the number of employees working in each job role.
+select count(*) from employees
+group by job_role;
+select*from employees;
+-- Q39. Display the total sales amount for each payment method.
+select payment_method,sum(total_amount)
+from sales
+group by payment_method;
+-- Q40. Display the number of sales transactions for each payment method.
+select payment_method, count(*)
+from sales
+group by payment_method;
+-- Q41. Display the total sales amount generated by each store.
+select store_id,sum(total_amount)
+from sales
+group by store_id;
+-- Q42. Display the total quantity sold for each product.
+select product_id,sum(quantity) total_quantity
+from sale_items
+group by product_id;
+-- Q43. Display the average selling price for each category.
+select category_id,avg(selling_price) avg_sp
+from products
+group by category_id;
+-- Q44. Display the number of products supplied by each supplier.
+select supplier_id,count(*) products_bysupplier
+from products
+group by supplier_id;
+-- Q45. Display the current stock quantity for every product in every store.
+select product_id,store_id,sum(stock_quantity)
+from inventory
+group by product_id,store_id;
+-- Q46. Display products whose stock quantity is below their reorder level.
+SELECT product_id,
+       store_id,
+       stock_quantity,
+       reorder_level
+FROM inventory
+WHERE stock_quantity < reorder_level;
+-- Q47. Display products that currently have zero stock in any store.
+select product_id
+from inventory
+where stock_quantity=0;
+-- Q48. Display all returned products.
+select*from returns;
+-- Q49. Display the total refund amount from all returns.
+select sum(refund_amount)
+from returns;
+-- Q50. Display the number of returns for each return reason.
+select count(*)
+from returns
+group by reason;
