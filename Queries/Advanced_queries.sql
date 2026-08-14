@@ -1,5 +1,5 @@
 USE retail_db;
--- Q01. Rank all products based on their total sales revenue.
+--  Rank all products based on their total sales revenue.
 select p.product_id,
        p.product_name,
 	   sum(si.quantity*si.unit_price) as total_revenue,
@@ -9,7 +9,7 @@ select p.product_id,
          on p.product_id=si.product_id
          group by p.product_id,p.product_name;
          
--- Q02. Rank products within each category based on total quantity sold.
+--  Rank products within each category based on total quantity sold.
 select p.category_id, p.product_id,sum(si.quantity) as total_quantity,
 rank()over(partition by p.category_id order by sum(si.quantity) desc)rn
 from products as p
@@ -17,7 +17,7 @@ inner join sale_items as si
 on p.product_id=si.product_id
 group by p.product_id,p.category_id;
 
--- Q03. Find the top 3 products from every category based on revenue.
+-- Find the top 3 products from every category based on revenue.
 
 select*from
 (select p.product_id,p.category_id,sum(si.quantity*si.unit_price) as revenue,
@@ -28,7 +28,7 @@ on p.product_id=si.product_id
 group by p.category_id,p.product_id) t
 where rn<=3;
 
--- Q04. Find the top 3 customers from every customer segment based on total spending.
+--  Find the top 3 customers from every customer segment based on total spending.
 select *
 from
 (select c.customer_segment,c.customer_id,
@@ -40,7 +40,7 @@ on c.customer_id=s.customer_id
 group by c.customer_segment,c.customer_id ) t
 where rn<=3;
 
--- Q05. Rank stores based on their total yearly revenue.
+--  Rank stores based on their total yearly revenue.
 select st.store_id,sum(si.quantity*si.unit_price) as total_revenue,
 rank()over(order by sum(si.quantity*si.unit_price) desc) rn
 from stores as st
@@ -127,6 +127,7 @@ with sale_revenue as
            revenue,
 		   sum(revenue)over(partition by yearly_sale order by monthly_sale) as running_total
            from sale_revenue;
+           
 -- Q11. Find the first purchase date of every customer.
 select *from
 (select  distinct c.customer_id,
@@ -193,16 +194,131 @@ FROM (
          )t
 where monthly_revenue > previous_month;
 -- Q16. Find the month in which each product achieved its highest sales.
-
+select*
+from
+(with cal as
+ (select 
+       p.product_id,
+       month(s.sale_date) as month,
+       year(s.sale_date) as year,
+       sum(si.quantity*si.unit_price) as monthly_sale
+       from products as p
+       inner join sale_items as si
+       on p.product_id=si.product_id
+       inner join sales as s
+       on si.sale_id=s.sale_id
+       group by p.product_id,month(s.sale_date),
+       year(s.sale_date) )
+       select 
+               product_id,
+               month,
+              year,
+              monthly_sale,
+              rank()over(partition by product_id order by monthly_sale desc) as rn
+              from cal ) t
+              where rn =1;
+       
 -- Q17. Find the top-selling product for every month.
-
+select*
+from
+(with cal as 
+(select 
+       p.product_id,
+       month(s.sale_date) as month,
+       year(s.sale_date) as year,
+       sum(si.quantity) as top_sale
+    from products as p
+	inner join sale_items as si
+       on p.product_id=si.product_id
+	inner join sales as s
+       on si.sale_id=s.sale_id
+	group by p.product_id,month(s.sale_date),
+       year(s.sale_date) )
+       select 
+			   product_id,
+               month,
+               year,
+               top_sale,
+              rank()over(partition by year,month
+              order by top_sale desc) as rn
+              from cal ) t
+              where rn =1;
 -- Q18. Find the top-performing store for every month.
-
+select*
+from
+(with cal as
+ (select 
+       st.store_id,
+       month(s.sale_date) as month,
+       year(s.sale_date) as year,
+       sum(si.quantity*si.unit_price) as total_revenue
+       from stores as st
+	inner join sales as s
+       on st.store_id=s.store_id
+	inner join sale_items as si
+       on s.sale_id=si.sale_id
+	group by st.store_id,
+       month(s.sale_date),
+       year(s.sale_date) )
+       select 
+			   store_id,
+               month,
+               year,
+               total_revenue,
+              rank()over(partition by year,month 
+              order by total_revenue desc) as rn
+              from cal ) t
+              where rn =1;
 -- Q19. Find each store's percentage contribution to total company revenue.
-
+with cal as
+(select st.store_id,
+       sum(si.quantity*si.unit_price) as total_revenue
+       from stores as st
+	inner join sales as s
+       on st.store_id=s.store_id
+	inner join sale_items as si
+      on s.sale_id=si.sale_id
+	group by st.store_id)
+         select store_id,
+                total_revenue,
+                round(total_revenue/
+                 sum(total_revenue)over() *100,2) as percentage_contri
+                 from cal;
+       
 -- Q20. Find each category's percentage contribution to total revenue.
+with cal as
+(select c.category_id,
+       sum(si.quantity*si.unit_price) as total_revenue
+       from categories as c
+	inner join products as p
+       on c.category_id=p.category_id
+	inner join sale_items as si
+      on p.product_id=si.product_id
+	group by c.category_id)
+         select category_id,
+                total_revenue,
+                round(total_revenue/
+                 sum(total_revenue)over() *100,2) as percentage_contri
+                 from cal;
 
 -- Q21. Find customers contributing to the top 80% of total revenue.
+select *
+from(
+with cal as
+(select c.customer_id,
+       sum(si.quantity*si.unit_price) as total_revenue
+       from customers as c
+	inner join sales as s
+       on c.customer_id=s.customer_id
+	inner join sale_items as si
+      on s.sale_id=si.sale_id
+	group by c.customer_id)
+         select customer_id,
+                total_revenue,
+                round(sumtotal_revenue/
+                 sum(total_revenue)over() *100,2) as percentage_contri
+                 from cal )t
+                 where percentage_contri <= 80;
 
 -- Q22. Find products contributing to the top 80% of total sales revenue.
 
