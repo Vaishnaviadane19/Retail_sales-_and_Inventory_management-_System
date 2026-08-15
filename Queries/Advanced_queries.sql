@@ -50,7 +50,7 @@ inner join sale_items as si
 on s.sale_id=si.sale_id
 group by st.store_id;
 
--- Q06. Find the monthly revenue along with the previous month's revenue.
+-- . Find the monthly revenue along with the previous month's revenue.
 with monthly_sales as 
 (select
 year(s.sale_date) as yearly_revenue,
@@ -70,7 +70,7 @@ group by
              as previous_month_revenue
              from monthly_sales;
 
--- Q07. Find the monthly revenue along with the next month's revenue.
+--  Find the monthly revenue along with the next month's revenue.
 with monthly_sales as 
 (select
 year(s.sale_date) as yearly_revenue,
@@ -90,9 +90,7 @@ group by
              as next_month_revenue
              from monthly_sales;
 
--- Q08. Calculate the month-over-month revenue growth for each month.
-
--- Q09. Calculate the running total of sales revenue throughout each year.
+-- Calculate the running total of sales revenue throughout each year.
  with sale_revenue as 
  (select 
 	   year(s.sale_date) as yearly_sale,
@@ -110,7 +108,7 @@ group by
 		   sum(revenue)over(partition by yearly_sale order by monthly_sale) as running_total
            from sale_revenue;
            
--- Q10. Calculate the running total of revenue for every store.
+-- . Calculate the running total of revenue for every store.
 with sale_revenue as 
  (select 
 	   year(s.sale_date) as yearly_sale,
@@ -128,7 +126,7 @@ with sale_revenue as
 		   sum(revenue)over(partition by yearly_sale order by monthly_sale) as running_total
            from sale_revenue;
            
--- Q11. Find the first purchase date of every customer.
+--  Find the first purchase date of every customer.
 select *from
 (select  distinct c.customer_id,
         c.first_name,
@@ -138,7 +136,7 @@ from customers as c
 inner join sales as s
 on c.customer_id=s.customer_id)t;
 
--- Q12. Find the most recent purchase date of every customer.
+--  Find the most recent purchase date of every customer.
 select *from
 (select  distinct c.customer_id,
         c.first_name,
@@ -148,7 +146,7 @@ from customers as c
 inner join sales as s
 on c.customer_id=s.customer_id)t;
 
--- Q13. Find customers whose latest purchase occurred more than 180 days ago.
+-- . Find customers whose latest purchase occurred more than 180 days ago.
 select *from
 (select  distinct c.customer_id,
         c.first_name,
@@ -158,10 +156,8 @@ from customers as c
 inner join sales as s
 on c.customer_id=s.customer_id)t
 where datediff(curdate() ,latest_purchase_date) >180;
-
--- Q14. Find customers who made purchases in at least 3 consecutive months
      
--- Q15. Find products whose sales increased compared with the previous month.
+-- . Find products whose sales increased compared with the previous month.
  with current_sale as (select 
 	   p.product_id,
 	   year(s.sale_date) as yearly_sale,
@@ -193,7 +189,8 @@ FROM (
          from current_sale 
          )t
 where monthly_revenue > previous_month;
--- Q16. Find the month in which each product achieved its highest sales.
+
+--  Find the month in which each product achieved its highest sales.
 select*
 from
 (with cal as
@@ -218,7 +215,7 @@ from
               from cal ) t
               where rn =1;
        
--- Q17. Find the top-selling product for every month.
+-- . Find the top-selling product for every month.
 select*
 from
 (with cal as 
@@ -243,7 +240,7 @@ from
               order by top_sale desc) as rn
               from cal ) t
               where rn =1;
--- Q18. Find the top-performing store for every month.
+--  Find the top-performing store for every month.
 select*
 from
 (with cal as
@@ -269,7 +266,8 @@ from
               order by total_revenue desc) as rn
               from cal ) t
               where rn =1;
--- Q19. Find each store's percentage contribution to total company revenue.
+              
+--  Find each store's percentage contribution to total company revenue.
 with cal as
 (select st.store_id,
        sum(si.quantity*si.unit_price) as total_revenue
@@ -285,7 +283,7 @@ with cal as
                  sum(total_revenue)over() *100,2) as percentage_contri
                  from cal;
        
--- Q20. Find each category's percentage contribution to total revenue.
+-- Find each category's percentage contribution to total revenue.
 with cal as
 (select c.category_id,
        sum(si.quantity*si.unit_price) as total_revenue
@@ -301,7 +299,7 @@ with cal as
                  sum(total_revenue)over() *100,2) as percentage_contri
                  from cal;
 
--- Q21. Find customers contributing to the top 80% of total revenue.
+--  Find customers contributing to the top 80% of total revenue.
 select *
 from(
 with cal as
@@ -315,65 +313,263 @@ with cal as
 	group by c.customer_id)
          select customer_id,
                 total_revenue,
-                round(sumtotal_revenue/
+                round(total_revenue/
                  sum(total_revenue)over() *100,2) as percentage_contri
                  from cal )t
                  where percentage_contri <= 80;
 
--- Q22. Find products contributing to the top 80% of total sales revenue.
+--  Find products contributing to the top 80% of total sales revenue.
+select *
+from(
+with cal as
+(select p.product_id,
+       sum(si.quantity*si.unit_price) as total_revenue
+       from products as p
+	inner join sale_items as si
+       on p.product_id=si.product_id
+	group by p.product_id)
+         select product_id,
+                total_revenue,
+                round(total_revenue/
+                 sum(total_revenue)over() *100,2) as percentage_contri
+                 from cal )t
+                 where percentage_contri <= 80;
+--  Identify products whose sales are above their category's average sales.
+ select*
+ from
+ (with t as(select p.product_id,
+                  p.category_id,
+        sum(si.quantity*si.unit_price) total_sale
+        from products as p
+	inner join sale_items as si
+       on p.product_id=si.product_id
+       group by p.product_id,
+                p.category_id)
+                select product_id,
+					   total_sale,
+                       avg(total_sale)over(partition by category_id ) as avg_category_sale
+                       from t) t1
+                       
+                       where total_sale  > avg_category_sale;
 
--- Q23. Identify products whose sales are above their category's average sales.
+--  Find products whose selling price is above their category's average selling price.
+select*
+from
+(with t as (select p.product_id,
+                  p.category_id,
+       sum(si.quantity*si.unit_price) as total_selling
+       from products as p
+	inner join sale_items as si
+      on p.product_id=si.product_id
+      group by p.product_id,
+			   p.category_id)
+                 select category_id,
+                         product_id,
+						total_selling,
+                         avg(total_selling)over(partition by category_id) avg_selling
+                         from t) t1
+                         where total_selling > avg_selling;
+       
+--  Find products with high sales quantity but low inventory.
+ select p.product_id,
+		i.stock_quantity,
+       sum(si.quantity) as sale_quantity
+	from products as p
+    inner join sale_items as si
+        on p.product_id=si.product_id
+	inner join inventory as i
+       on p.product_id=i.product_id
+        group by p.product_id,
+                 i.stock_quantity
+                        having sale_quantity > stock_quantity;
+                        
+--  Find products with low sales quantity but high inventory.
+select p.product_id,
+		i.stock_quantity as stock_quantity,
+       sum(si.quantity) as sale_quantity
+	from products as p
+    inner join sale_items as si
+        on p.product_id=si.product_id
+	inner join inventory as i
+       on p.product_id=i.product_id
+        group by p.product_id,
+                 i.stock_quantity
+                        having sale_quantity < stock_quantity;
+                        
+--  Identify potentially overstocked products based on inventory and sales activity.
+ with product_data as (select p.product_id,
+		i.stock_quantity as stock,
+       sum(si.quantity) as sale_quantity
+	from products as p
+    inner join sale_items as si
+        on p.product_id=si.product_id
+	inner join inventory as i
+       on p.product_id=i.product_id
+        group by p.product_id,
+                 i.stock_quantity
+                       )
+                       select *from (
+                       select product_id,
+                              stock,
+                              sale_quantity,
+                              avg(stock)over() as avg_stock,
+                              avg(sale_quantity)over() as avg_quantity
+                              from product_data)t
+                              where sale_quantity <avg_quantity and
+                                    stock > avg_stock;
+                       
 
--- Q24. Identify stores whose revenue is above their state's average store revenue.
+--  Calculate inventory turnover for each product.
+with data as (select p.product_id,
+       round(sum(si.quantity*si.unit_price),2) as total_quantity_sold,
+       sum(i.stock_quantity) as current_stock
+from products as p
+   inner join sale_items as  si
+      on p.product_id=si.product_id
+	inner join inventory as i
+      on p.product_id=i.product_id
+	group by p.product_id)
+    select product_id,
+           total_quantity_sold,
+           current_stock,
+           round(total_quantity_sold /
+                 avg(current_stock)over(partition by product_id),2) as inventory_turnover
+                 from data;
+                 
+--  Find products that require immediate replenishment based on stock and sales activity.
+with product_data as (select p.product_id,
+		p.category_id,
+		i.stock_quantity as stock,
+       sum(si.quantity) as sale_quantity,
+       i.reorder_level 
+	from products as p
+    inner join sale_items as si
+        on p.product_id=si.product_id
+	inner join inventory as i
+       on p.product_id=i.product_id
+        group by p.product_id,
+                 p.category_id,
+                 i.stock_quantity,
+                 i.reorder_level
+                       )
+                       select *from (
+                       select product_id,
+                              stock,
+                              sale_quantity,
+                              reorder_level,
+                              avg(stock)over() as avg_stock,
+                              avg(sale_quantity)over(partition by category_id) as avg_quantity
+                              from product_data)t
+                              where sale_quantity > avg_quantity and
+                                    stock < reorder_level;
+                                    
+-- find the percentage of customers who made at least 2 purchases
+with t as (select 
+       c.customer_id ,
+	   count(s.sale_id) total_purchases
+       from customers as c
+inner join sales as s
+    on c.customer_id=s.customer_id
+    group by c.customer_id
+    having count(s.sale_id) >=2)
+    ,
+      total_cust as (select count(*) as repeat_customers,
+            (select count(*) from customers) as total_customers
+            from t
+            )
+            select 
+					repeat_customers,
+                    total_customers,
+                    round(repeat_customers/total_customers*100 ,2)
+                    as repeat_percentage
+                    from total_cust;
+                    
+--  Customer purchase gap
+-- For every customer, calculate the number of days between each purchase and their previous purchase. 
+-- Then find the longest gap for each customer.
+with calculation as (select c.customer_id,
+                    s.sale_date as purchase_date
+from customers as c
+inner join sales as s
+	   on c.customer_id=s.customer_id
+group by c.customer_id,
+         s.sale_date),
+previous_purchase as (
+		select  
+        customer_id,
+		purchase_date,
+		lag(purchase_date)over(partition by customer_id 
+			order by purchase_date asc) 
+			as previous_purchase_date
+			from calculation ),
+gaps as(
+select
+customer_id,
+datediff( purchase_date,previous_purchase_date) as purchase_gap
+from previous_purchase
+)
+select customer_id,
+       max(purchase_gap) as longest_gap
+       from gaps
+       group by customer_id;
 
--- Q25. Find products whose selling price is above their category's average selling price.
-
--- Q26. Find products with high sales quantity but low inventory.
-
--- Q27. Find products with low sales quantity but high inventory.
-
--- Q28. Identify potentially overstocked products based on inventory and sales activity.
-
--- Q29. Identify potentially slow-moving products based on recent sales activity.
-
--- Q30. Calculate inventory turnover for each product.
-
--- Q31. Find products that require immediate replenishment based on stock and sales activity.
-
--- Q32. Find stores with the highest inventory value.
-
--- Q33. Find the total inventory value for every store.
-
--- Q34. Find the top 10 products by inventory value.
-
--- Q35. Calculate the return rate for every product.
-
--- Q36. Find products with a return rate higher than the overall average return rate.
-
--- Q37. Find customers who have returned products but have never made another purchase afterward.
-
--- Q38. Find the average number of days between two purchases for each customer.
-
--- Q39. Find customers whose spending increased every month for at least 3 consecutive months.
-
--- Q40. Find the longest gap between purchases for each customer.
-
--- Q41. Find the best-performing product in every store.
-
--- Q42. Find products that are among the top 10 sellers in more than one store.
-
--- Q43. Find stores whose monthly revenue has consistently increased for three consecutive months.
-
--- Q44. Find the category with the highest month-over-month growth.
-
--- Q45. Find the percentage of customers who are repeat buyers.
-
--- Q46. Find the percentage of total sales revenue generated by the top 10 customers.
-
--- Q47. Find customers who purchased products from every major product category.
-
--- Q48. Find suppliers whose products have both high sales and high return rates.
-
--- Q49. Create a consolidated monthly sales report containing revenue, quantity sold, number of orders, average order value, and month-over-month growth.
-
--- Q50. Create a product performance report containing sales quantity, revenue, return quantity, return rate, current stock, inventory value, and product ranking.
+--  Create a consolidated monthly sales report containing revenue, 
+-- quantity sold, number of orders, average order value, and month-over-month growth.
+with data as (select p.product_id,
+      month(s.sale_date) as month,
+      year(s.sale_date) as year,
+      sum(si.quantity*si.unit_price) as monthly_revenue,
+      sum(si.quantity) as total_quantity_sold,
+      count(distinct s.sale_id) as number_of_order
+      from products as p
+inner join sale_items as si
+   on p.product_id=si.product_id
+inner join sales as s
+  on s.sale_id=si.sale_id
+   group by product_id,
+          year(s.sale_date),
+          month(s.sale_date)
+  order by year,month),
+             previous_month as( select product_id,
+					month,year,
+                    monthly_revenue,
+                    total_quantity_sold,
+                    number_of_order,
+                    round(avg(monthly_revenue/number_of_order)over(),2) as avg_order_value,
+                    lag(monthly_revenue)over(order by year,month) previous_revenue
+                    from data)
+                    select
+                           year,
+                           month,
+                           monthly_revenue,
+                           previous_revenue,
+                           round(
+                           (monthly_revenue-previous_revenue)/previous_revenue *100,2)as mom_growth
+                           from previous_month;
+                           
+--  Create a product performance report containing sales quantity, revenue,
+--  return quantity, return rate, current stock, inventory value, and product ranking.
+with data as (select p.product_id,
+	   sum(si.quantity) as sale_quantity,
+       sum(si.quantity*si.unit_price) as sale_revenue,
+       sum(r.quantity) as return_quantity,
+       sum(p.cost_price*i.stock_quantity) as inventory_value,
+       i.stock_quantity as current_stock
+from products as p
+    inner join sale_items as si
+     on p.product_id=si.product_id
+	inner join inventory as i
+	on p.product_id=i.product_id
+    inner join returns as r
+    on p.product_id=r.product_id
+group by p.product_id,i.stock_quantity 
+)
+                     select product_id,
+                            sale_quantity,
+                            sale_revenue,
+                            return_quantity,
+                            inventory_value,
+                            round((sale_quantity/return_quantity) *100,2) as return_rate,
+                            rank()over(partition by product_id) rn
+                            from data;
+    
